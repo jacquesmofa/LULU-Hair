@@ -1,0 +1,777 @@
+{
+  "categories": [
+    {
+      "id": "knotless",
+      "name": {
+        "fr": "Tresses knotless & box braids",
+        "en": "Knotless & box braids"
+      },
+      "tagline": {
+        "fr": "Légères, nettes, sans tension à la racine.",
+        "en": "Light, neat, no tension at the root."
+      },
+      "image": "/media/lulu/jumbo-box-braids.webp",
+      "alt": {
+        "fr": "Grosses tresses box braids noires, raies en losanges nettes",
+        "en": "Large black box braids with clean diamond parts"
+      },
+      "services": [
+        {
+          "id": "large-knotless",
+          "setmore": "ce3b6b4a-5b42-43e5-8fc4-7e6097f3b909",
+          "name": {
+            "fr": "Grandes tresses knotless",
+            "en": "Large knotless braids"
+          },
+          "minutes": 180,
+          "price": 120,
+          "desc": {
+            "fr": "Grandes tresses sans nœuds ou box braids.",
+            "en": "Large knotless or box braids."
+          },
+          "extras": {
+            "fr": [
+              "Extensions incluses : + 25 $",
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Extensions included: + $25",
+              "Price adjusted for length"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/7190007/pexels-photo-7190007.jpeg",
+          "alt": {
+            "fr": "Femme de profil portant de longues tresses",
+            "en": "Woman in profile wearing long braids"
+          }
+        },
+        {
+          "id": "medium-knotless",
+          "setmore": "0861941f-8623-4cfa-bffa-661e49d4f5c5",
+          "name": {
+            "fr": "Tresses knotless moyennes",
+            "en": "Medium knotless braids"
+          },
+          "minutes": 240,
+          "price": 150,
+          "desc": {
+            "fr": "Tresses sans nœuds (ou box braids) de taille moyenne.",
+            "en": "Medium-size knotless (or box) braids."
+          },
+          "extras": {
+            "fr": [
+              "Extensions incluses : + 25 $",
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Extensions included: + $25",
+              "Price adjusted for length"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/18006319/pexels-photo-18006319.jpeg",
+          "alt": {
+            "fr": "Femme aux longues tresses fines, les yeux fermés",
+            "en": "Woman with long fine braids, eyes closed"
+          }
+        },
+        {
+          "id": "small-knotless",
+          "setmore": "91b87e16-1d89-49a1-8037-0680d4253b88",
+          "name": {
+            "fr": "Petites tresses knotless",
+            "en": "Small knotless braids"
+          },
+          "minutes": 450,
+          "price": 230,
+          "desc": {
+            "fr": "Petites tresses « knotless » ou « box braids ».",
+            "en": "Small knotless or box braids."
+          },
+          "extras": {
+            "fr": [
+              "Extensions incluses : + 25 $",
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Extensions included: + $25",
+              "Price adjusted for length"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/35272483/pexels-photo-35272483.jpeg",
+          "alt": {
+            "fr": "Dos d'une femme aux longues tresses fines dans un jardin",
+            "en": "Back view of a woman with long fine braids in a garden"
+          }
+        },
+        {
+          "id": "jumbo-braids",
+          "setmore": "6cfb22f1-51e0-4ec4-a2a5-1c9fc4b8eed2",
+          "name": {
+            "fr": "Tresses jumbo",
+            "en": "Jumbo braids"
+          },
+          "minutes": 150,
+          "price": 100,
+          "desc": {
+            "fr": "Tresses knotless ou box braids format jumbo.",
+            "en": "Jumbo knotless or box braids."
+          },
+          "extras": {
+            "fr": [
+              "Extensions incluses : + 25 $",
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Extensions included: + $25",
+              "Price adjusted for length"
+            ]
+          },
+          "image": "/media/lulu/jumbo-box-braids.webp",
+          "alt": {
+            "fr": "Grosses tresses box braids noires, raies en losanges",
+            "en": "Large black box braids with diamond parts"
+          }
+        },
+        {
+          "id": "french-curl",
+          "setmore": "95eef198-2c00-470f-92f2-f9df3fa088a0",
+          "name": {
+            "fr": "French curl braids",
+            "en": "French curl braids"
+          },
+          "minutes": 240,
+          "price": 150,
+          "desc": {
+            "fr": "Des tresses soignées à la racine qui se prolongent en boucles souples et rebondies vers les pointes. Une coiffure protectrice très populaire.",
+            "en": "Neat braids at the root that turn into soft, bouncy spiral curls toward the ends. A favourite protective style."
+          },
+          "extras": {
+            "fr": [
+              "Le prix varie selon la longueur et la taille"
+            ],
+            "en": [
+              "Price varies with length and size"
+            ]
+          },
+          "image": "/media/lulu/french-curl-braids.webp",
+          "alt": {
+            "fr": "Fines tresses brunes aux pointes bouclées couleur caramel",
+            "en": "Fine brown braids with caramel curly ends"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boho",
+      "name": {
+        "fr": "Boho braids",
+        "en": "Boho braids"
+      },
+      "tagline": {
+        "fr": "Des tresses parsemées de boucles libres, romantiques et légères.",
+        "en": "Braids with loose curls running through: romantic and light."
+      },
+      "image": "/media/lulu/boho-curly-braids.webp",
+      "alt": {
+        "fr": "Longues boho braids bouclées, noires aux reflets caramel",
+        "en": "Long curly boho braids, black with caramel highlights"
+      },
+      "services": [
+        {
+          "id": "jumbo-boho",
+          "setmore": "0cd344b1-f398-48f1-b237-48980f5bbc33",
+          "name": {
+            "fr": "Boho jumbo",
+            "en": "Jumbo boho"
+          },
+          "minutes": 200,
+          "price": 150,
+          "desc": {
+            "fr": "Boho braids format jumbo, rapides et spectaculaires.",
+            "en": "Jumbo boho braids: quick and striking."
+          },
+          "extras": {
+            "fr": [
+              "Mi-dos : − 20 $",
+              "Longueur supplémentaire : + 25 $"
+            ],
+            "en": [
+              "Middle back: − $20",
+              "Extra length: + $25"
+            ]
+          }
+        },
+        {
+          "id": "large-boho",
+          "setmore": "cb34907d-dd6b-4586-bdc6-498a835729e2",
+          "name": {
+            "fr": "Grandes boho braids",
+            "en": "Large boho braids"
+          },
+          "minutes": 340,
+          "price": 180,
+          "desc": {
+            "fr": "Grandes boho braids avec boucles libres.",
+            "en": "Large boho braids with loose curls."
+          },
+          "extras": {
+            "fr": [
+              "Mi-dos : − 20 $",
+              "Longueur supplémentaire : + 25 $",
+              "Torsades (twists) : + 30 $"
+            ],
+            "en": [
+              "Middle back: − $20",
+              "Extra length: + $25",
+              "Twists: + $30"
+            ]
+          }
+        },
+        {
+          "id": "medium-boho",
+          "setmore": "8d2f7636-b7d5-44fe-a42f-694541968c6e",
+          "name": {
+            "fr": "Boho braids moyennes",
+            "en": "Medium boho braids"
+          },
+          "minutes": 300,
+          "price": 200,
+          "desc": {
+            "fr": "Boho braids de taille moyenne : l'équilibre parfait entre volume et légèreté.",
+            "en": "Medium boho braids: the perfect balance of volume and lightness."
+          },
+          "extras": {
+            "fr": [
+              "Mi-dos : − 20 $",
+              "Longueur supplémentaire : + 25 $",
+              "Torsades (twists) : + 30 $"
+            ],
+            "en": [
+              "Middle back: − $20",
+              "Extra length: + $25",
+              "Twists: + $30"
+            ]
+          },
+          "image": "/media/lulu/boho-curly-braids.webp",
+          "alt": {
+            "fr": "Longues boho braids bouclées aux reflets caramel",
+            "en": "Long curly boho braids with caramel highlights"
+          }
+        },
+        {
+          "id": "small-boho",
+          "setmore": "ebf344ae-f273-4bba-9c1a-bfeac5f53612",
+          "name": {
+            "fr": "Petites boho braids",
+            "en": "Small boho braids"
+          },
+          "minutes": 420,
+          "price": 280,
+          "desc": {
+            "fr": "Petites boho braids, fines et pleines de boucles.",
+            "en": "Small boho braids: fine and full of curls."
+          },
+          "extras": {
+            "fr": [
+              "Mi-dos : − 20 $",
+              "Longueur supplémentaire : + 25 $",
+              "Torsades (twists) : + 30 $"
+            ],
+            "en": [
+              "Middle back: − $20",
+              "Extra length: + $25",
+              "Twists: + $30"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cornrows",
+      "name": {
+        "fr": "Nattes collées, stitch & Fulani",
+        "en": "Cornrows, stitch & Fulani"
+      },
+      "tagline": {
+        "fr": "Des lignes nettes, des motifs dessinés à la main.",
+        "en": "Clean lines and hand-drawn designs."
+      },
+      "image": "/media/lulu/stitch-design-cornrows.webp",
+      "alt": {
+        "fr": "Nattes collées en motifs courbes avec baby hair travaillés",
+        "en": "Curved design cornrows with sculpted baby hair"
+      },
+      "services": [
+        {
+          "id": "stitch-braids",
+          "setmore": "5e255e11-00ca-422b-bc7d-29ddf666d692",
+          "name": {
+            "fr": "6 ou 8 stitch braids",
+            "en": "6 or 8 stitch braids"
+          },
+          "minutes": 180,
+          "price": 100,
+          "desc": {
+            "fr": "Nattes collées « stitch » aux lignes parfaitement nettes. 6 nattes : 100 $ · 8 nattes : 120 $.",
+            "en": "Stitch cornrows with perfectly clean lines. 6 braids: $100 · 8 braids: $120."
+          },
+          "extras": {
+            "fr": [
+              "Avec motif (design) : + 20 $"
+            ],
+            "en": [
+              "With a design: + $20"
+            ]
+          },
+          "image": "/media/lulu/stitch-design-cornrows.webp",
+          "alt": {
+            "fr": "Nattes collées en motifs courbes",
+            "en": "Curved design cornrows"
+          }
+        },
+        {
+          "id": "fulani",
+          "setmore": "e1f3bb5b-5f23-4f45-8c3f-ba60cac93680",
+          "name": {
+            "fr": "Tresses Fulani",
+            "en": "Fulani braids"
+          },
+          "minutes": 300,
+          "price": 150,
+          "desc": {
+            "fr": "Coiffure mi-attachée : nattes collées sur le devant et tresses à l'arrière.",
+            "en": "Half up, half down: cornrows at the front and braids behind."
+          },
+          "extras": {
+            "fr": [
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Price adjusted for length"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/33603048/pexels-photo-33603048.jpeg",
+          "alt": {
+            "fr": "Femme aux longues tresses sur fond rouge",
+            "en": "Woman with long braids against a red background"
+          }
+        },
+        {
+          "id": "feed-in",
+          "setmore": "ae267cb6-6c91-4991-be2f-a4089c497879",
+          "name": {
+            "fr": "Feed-in / nattes vers l'arrière",
+            "en": "Straight-back feed-ins / cornrows"
+          },
+          "minutes": 180,
+          "price": 100,
+          "desc": {
+            "fr": "Nattes collées simples et nettes, vers l'arrière. Longueur jusqu'à la taille ou aux fesses au choix.",
+            "en": "Simple, clean straight-back feed-ins. Waist or butt length optional."
+          },
+          "extras": {
+            "fr": [
+              "Pointes bouclées : + 20 $",
+              "Mèches bouclées boho : + 20 $"
+            ],
+            "en": [
+              "Curly ends: + $20",
+              "Boho added curls: + $20"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/32426283/pexels-photo-32426283.jpeg",
+          "alt": {
+            "fr": "Portrait d'une femme aux nattes collées dans une lumière chaude",
+            "en": "Portrait of a woman with cornrows in warm light"
+          }
+        },
+        {
+          "id": "wash-cornrows",
+          "setmore": "8932e914-75d5-4add-a108-fd6646229931",
+          "name": {
+            "fr": "Lavage & nattes (pose de perruque)",
+            "en": "Wash & cornrows (for wigs)"
+          },
+          "minutes": 80,
+          "price": 95,
+          "desc": {
+            "fr": "Nattes collées classiques pour la pose de perruques : lavage en profondeur et brushing, 8 à 12 nattes. Sans ajout d'extensions.",
+            "en": "Classic cornrows to wear under wigs: deep wash and blow-dry, 8 to 12 cornrows. No extensions added."
+          },
+          "extras": {
+            "fr": [
+              "2 à 6 nattes supplémentaires : + 20 $"
+            ],
+            "en": [
+              "2 to 6 extra cornrows: + $20"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/33664383/pexels-photo-33664383.jpeg",
+          "alt": {
+            "fr": "Vue de dessus de nattes collées fines",
+            "en": "Top view of fine cornrows"
+          }
+        }
+      ]
+    },
+    {
+      "id": "twists",
+      "name": {
+        "fr": "Twists & locs",
+        "en": "Twists & locs"
+      },
+      "tagline": {
+        "fr": "Torsades, miracle knots et faux locs : du naturel, du volume, du style.",
+        "en": "Twists, miracle knots and faux locs: natural texture, volume and style."
+      },
+      "image": "/media/lulu/marley-twists-long.webp",
+      "alt": {
+        "fr": "Longues Marley twists brun foncé",
+        "en": "Long dark brown Marley twists"
+      },
+      "services": [
+        {
+          "id": "marley-twists",
+          "setmore": "5bc8edc7-cfb2-4f63-92c2-a44c5651547e",
+          "name": {
+            "fr": "Marley twists",
+            "en": "Marley twists"
+          },
+          "minutes": 240,
+          "price": 180,
+          "desc": {
+            "fr": "Torsades protectrices réalisées avec des extensions Marley pour un rendu plus volumineux, texture afro. Prix pour la taille moyenne.",
+            "en": "Protective twists made with Marley hair for a fuller, Afro-textured look. Price for medium size."
+          },
+          "extras": {
+            "fr": [
+              "Small medium : + 25 $",
+              "Small : + 50 $",
+              "Mi-dos : − 20 $",
+              "Longueur supplémentaire : + 25 $",
+              "Pointes bouclées : + 10 $",
+              "Pointes en bantu knots : + 15 $",
+              "Mèches bouclées boho : + 20 $"
+            ],
+            "en": [
+              "Small medium: + $25",
+              "Small: + $50",
+              "Middle back: − $20",
+              "Extra length: + $25",
+              "Curly ends: + $10",
+              "Bantu knot ends: + $15",
+              "Boho added curls: + $20"
+            ]
+          },
+          "image": "/media/lulu/marley-twists-long.webp",
+          "alt": {
+            "fr": "Longues Marley twists brun foncé",
+            "en": "Long dark brown Marley twists"
+          }
+        },
+        {
+          "id": "kinky-twists",
+          "setmore": "f8b2937f-4d62-4e74-86c2-4c95c9469fe4",
+          "name": {
+            "fr": "Kinky twists",
+            "en": "Kinky twists"
+          },
+          "minutes": 325,
+          "price": 180,
+          "desc": {
+            "fr": "Pour un rendu encore plus naturel, choisissez le kinky afro humain (QVR), sinon synthétique. Prix pour la taille small medium, longueur épaules.",
+            "en": "For the most natural look choose human Afro kinky hair (QVR), otherwise synthetic. Price for small medium size, shoulder length."
+          },
+          "extras": {
+            "fr": [
+              "Kinky synthétique inclus : + 30 $",
+              "Small : + 35 $",
+              "Extra small : + 95 $",
+              "Mi-dos : + 20 $"
+            ],
+            "en": [
+              "Synthetic kinky included: + $30",
+              "Small: + $35",
+              "Extra small: + $95",
+              "Middle back: + $20"
+            ]
+          },
+          "image": "/media/lulu/kinky-twists-updo.webp",
+          "alt": {
+            "fr": "Twists bouclées relevées en chignon, raies carrées nettes",
+            "en": "Curly twists in a high bun with neat square parts"
+          }
+        },
+        {
+          "id": "natural-twists",
+          "setmore": "7673870b-1906-4d69-9c67-90c6b8d17f26",
+          "name": {
+            "fr": "Twists naturelles",
+            "en": "Natural twists"
+          },
+          "minutes": 120,
+          "price": 100,
+          "desc": {
+            "fr": "Légères, peu de tension, idéales pour les cheveux naturels. Prix pour des twists small medium sur cheveux naturels.",
+            "en": "Lightweight, low tension, great for natural hair. Price for small medium twists on natural hair."
+          },
+          "extras": {
+            "fr": [
+              "Taille small : + 25 $",
+              "Small avec extensions ajoutées : + 25 $ (apportez du kinky, ou Lulu le fournit)"
+            ],
+            "en": [
+              "Small size: + $25",
+              "Small with added extensions: + $25 (bring kinky hair, or Lulu provides it)"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/30091514/pexels-photo-30091514.jpeg",
+          "alt": {
+            "fr": "Femme souriante aux twists naturelles",
+            "en": "Smiling woman with natural twists"
+          }
+        },
+        {
+          "id": "mini-twists",
+          "setmore": "c71b2381-2498-443f-b9a2-97a6992598c3",
+          "name": {
+            "fr": "Mini twists",
+            "en": "Mini twists"
+          },
+          "minutes": 480,
+          "price": 350,
+          "desc": {
+            "fr": "Mini twists légères pour un look net, protecteur et naturel. Cheveux humains uniquement.",
+            "en": "Lightweight mini twists for a clean, protective, natural look. Human hair only."
+          },
+          "image": "https://images.pexels.com/photos/34191088/pexels-photo-34191088.jpeg",
+          "alt": {
+            "fr": "Gros plan de fines twists texturées",
+            "en": "Close-up of fine textured twists"
+          }
+        },
+        {
+          "id": "miracle-knots",
+          "setmore": "23988e04-4e30-4b13-8cd3-742b5f7d0633",
+          "name": {
+            "fr": "Miracle knots",
+            "en": "Miracle knots"
+          },
+          "minutes": 240,
+          "price": 200,
+          "desc": {
+            "fr": "Une coiffure protectrice sans mèches à tresser, pour le rendu le plus naturel possible tout en préservant le confort et la santé du cheveu. Légère et sans tension. Prix pour la taille small medium.",
+            "en": "A protective style with no braiding hair, for the most natural look while protecting comfort and hair health. Lightweight and tension free. Price for small medium."
+          },
+          "extras": {
+            "fr": [
+              "Cheveux à commander chez iseehair, Tinashe hair ou tout autre vendeur",
+              "Cheveux naturels assez longs pour tresser (10 à 13 cm minimum) ; cheveux fraîchement défrisés déconseillés",
+              "Cheveux naturels plus longs que le mi-dos : + 25 $",
+              "Raie small : + 35 $",
+              "Extra small : + 60 $"
+            ],
+            "en": [
+              "Hair can be ordered from iseehair, Tinashe hair or any vendor",
+              "Natural hair long enough to braid (4 to 5 inches minimum); freshly relaxed hair not recommended",
+              "Natural hair longer than middle back: + $25",
+              "Small parting: + $35",
+              "Extra small: + $60"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/40319895/pexels-photo-40319895.jpeg",
+          "alt": {
+            "fr": "Femme souriante aux tresses et créoles",
+            "en": "Smiling woman with braids and hoop earrings"
+          }
+        },
+        {
+          "id": "faux-locs",
+          "setmore": "284bb4c6-1824-43a6-a022-da69aa46636e",
+          "name": {
+            "fr": "Faux locs au crochet",
+            "en": "Crochet faux locs"
+          },
+          "minutes": 240,
+          "price": 150,
+          "desc": {
+            "fr": "Prix pour la taille moyenne. Apportez vos faux locs déjà sous forme crochet (le prix ne comprend pas leur fabrication).",
+            "en": "Price for medium size. Bring your faux locs already in crochet form (the price does not include building them)."
+          },
+          "extras": {
+            "fr": [
+              "Small medium : + 25 $"
+            ],
+            "en": [
+              "Small medium: + $25"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/12530818/pexels-photo-12530818.jpeg",
+          "alt": {
+            "fr": "Femme souriante aux locs",
+            "en": "Smiling woman with locs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "men-kids",
+      "name": {
+        "fr": "Hommes & enfants",
+        "en": "Men & kids"
+      },
+      "tagline": {
+        "fr": "Des nattes nettes pour monsieur, des tresses douces pour les petits.",
+        "en": "Clean cornrows for him, gentle braids for the little ones."
+      },
+      "image": "https://images.pexels.com/photos/41091531/pexels-photo-41091531.jpeg",
+      "alt": {
+        "fr": "Homme souriant aux nattes collées et lunettes",
+        "en": "Smiling man with cornrows and glasses"
+      },
+      "services": [
+        {
+          "id": "men-cornrows",
+          "setmore": "f213ea23-1288-40ce-ad0d-60f0d2443f30",
+          "name": {
+            "fr": "Nattes collées homme",
+            "en": "Men's cornrows"
+          },
+          "minutes": 120,
+          "price": 80,
+          "desc": {
+            "fr": "Nattes collées pour homme, raies nettes et précises. Prix sur cheveux naturels uniquement.",
+            "en": "Neat men's cornrows with clean, precise parts. Price on natural hair only."
+          },
+          "extras": {
+            "fr": [
+              "Extensions ajoutées : + 30 $"
+            ],
+            "en": [
+              "Added extensions: + $30"
+            ]
+          },
+          "image": "https://images.pexels.com/photos/41091531/pexels-photo-41091531.jpeg",
+          "alt": {
+            "fr": "Homme souriant aux nattes collées",
+            "en": "Smiling man with cornrows"
+          }
+        },
+        {
+          "id": "kids-braids",
+          "setmore": "65a40e14-5c10-4c9a-9b6a-f7c0670138fd",
+          "name": {
+            "fr": "Tresses enfants",
+            "en": "Kids' braids"
+          },
+          "minutes": 240,
+          "price": 100,
+          "desc": {
+            "fr": "Tous les styles de tresses pour enfants. Le prix varie selon le style.",
+            "en": "All braid styles for kids. Price varies with the style."
+          },
+          "image": "https://images.pexels.com/photos/14670843/pexels-photo-14670843.jpeg",
+          "alt": {
+            "fr": "Petite fille aux nattes collées et perles",
+            "en": "Little girl with cornrows and beads"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wigs",
+      "name": {
+        "fr": "Perruques, tissage & événements",
+        "en": "Wigs, sew-ins & events"
+      },
+      "tagline": {
+        "fr": "Pose, remise à neuf et coiffures de grands jours. Sur devis.",
+        "en": "Installs, revamps and big-day styling. By quote."
+      },
+      "image": "https://images.pexels.com/photos/6923437/pexels-photo-6923437.jpeg",
+      "alt": {
+        "fr": "Coiffeuse ajustant une perruque bouclée sur une cliente",
+        "en": "Stylist fitting a curly wig on a client"
+      },
+      "quote": true,
+      "services": [
+        {
+          "id": "wig-install",
+          "setmore": "",
+          "name": {
+            "fr": "Pose de perruque",
+            "en": "Wig install"
+          },
+          "minutes": null,
+          "price": null,
+          "desc": {
+            "fr": "Pose de perruque frontale ou closure, finition naturelle et tenue sécurisée.",
+            "en": "Frontal or closure wig install with a natural finish and a secure fit."
+          },
+          "image": "https://images.pexels.com/photos/6923437/pexels-photo-6923437.jpeg",
+          "alt": {
+            "fr": "Coiffeuse ajustant une perruque bouclée",
+            "en": "Stylist fitting a curly wig"
+          }
+        },
+        {
+          "id": "wig-revamp",
+          "setmore": "",
+          "name": {
+            "fr": "Remise à neuf de perruque",
+            "en": "Wig revamp"
+          },
+          "minutes": null,
+          "price": null,
+          "desc": {
+            "fr": "Lavage, soin, démêlage et recoiffage pour redonner vie à votre perruque.",
+            "en": "Wash, treatment, detangling and restyling to bring your wig back to life."
+          },
+          "image": "https://images.pexels.com/photos/6923450/pexels-photo-6923450.jpeg",
+          "alt": {
+            "fr": "Perruque bouclée coiffée en salon",
+            "en": "Curly wig styled in the salon"
+          }
+        },
+        {
+          "id": "sew-in",
+          "setmore": "",
+          "name": {
+            "fr": "Tissage & extensions",
+            "en": "Sew-ins & hair extensions"
+          },
+          "minutes": null,
+          "price": null,
+          "desc": {
+            "fr": "Tissage (sew-in) et pose d'extensions pour plus de longueur et de volume.",
+            "en": "Sew-ins and hair extensions for more length and volume."
+          },
+          "image": "https://images.pexels.com/photos/36441633/pexels-photo-36441633.jpeg",
+          "alt": {
+            "fr": "Femme se faisant tresser les cheveux en salon",
+            "en": "Woman having her hair braided in a salon"
+          }
+        },
+        {
+          "id": "event-styling",
+          "setmore": "",
+          "name": {
+            "fr": "Coiffure d'événement & mariée",
+            "en": "Event & bridal styling"
+          },
+          "minutes": null,
+          "price": null,
+          "desc": {
+            "fr": "Mariage, gala, shooting photo : une coiffure pensée pour votre grand jour.",
+            "en": "Wedding, gala, photo shoot: a style designed for your big day."
+          },
+          "image": "https://images.pexels.com/photos/34384310/pexels-photo-34384310.jpeg",
+          "alt": {
+            "fr": "Mariée dont la coiffure tressée est en préparation",
+            "en": "Bride having her braided hairstyle prepared"
+          }
+        }
+      ]
+    }
+  ]
+}

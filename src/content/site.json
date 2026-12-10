@@ -1,0 +1,55 @@
+{
+  "name": "Lulu Hair",
+  "owner": "Lucrece",
+  "tagline": { "fr": "Belle. Confiance. Toujours.", "en": "Beautiful. Confident. Always." },
+  "signature": "Belle Confiance Toujours",
+  "services": { "fr": "Tresses • Perruques • Extensions", "en": "Braids • Wigs • Hair extensions" },
+  "contact": {
+    "email": "lucresstientcheu0@gmail.com",
+    "phone": "+1 (438) 282-7441",
+    "whatsapp": "14382827441",
+    "address": "",
+    "mapUrl": "",
+    "hours": ""
+  },
+  "hours": { "fr": "8 h à 20 h", "en": "8 a.m. to 8 p.m." },
+  "locations": [
+    {
+      "id": "montreal",
+      "city": "Montréal",
+      "place": "Mamba Salon de Barbier",
+      "address": "5629, rue Sherbrooke Ouest",
+      "region": "Montréal (QC)",
+      "area": { "fr": "Notre-Dame-de-Grâce", "en": "Notre-Dame-de-Grâce" },
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=5629+Rue+Sherbrooke+Ouest+Montr%C3%A9al+QC",
+      "mapEmbed": "https://www.google.com/maps?q=5629+Rue+Sherbrooke+Ouest,+Montr%C3%A9al,+QC&output=embed"
+    },
+    {
+      "id": "brampton",
+      "city": "Brampton",
+      "place": "",
+      "address": "",
+      "region": "Brampton (ON)",
+      "area": { "fr": "", "en": "" },
+      "mapUrl": "",
+      "mapEmbed": ""
+    }
+  ],
+  "booking": {
+    "provider": "Setmore",
+    "url": "https://mambasalon.setmore.com/team/f0hbokfWzEBoUEw2G7WRHXSvyL3UX0oe",
+    "serviceUrl": "https://mambasalon.setmore.com/team/f0hbokfWzEBoUEw2G7WRHXSvyL3UX0oe?step=time-slot&products={id}&type=service&staff=f0hbokfWzEBoUEw2G7WRHXSvyL3UX0oe&staffSelected=false",
+    "embed": true
+  },
+  "review": {
+    "quote": "Amazing service. Awesome braids. Lulu takes her time and does an excellent job. It's more than a job.. It's an art!",
+    "author": "Nikki",
+    "source": "Setmore"
+  },
+  "socials": [
+    { "label": "Instagram", "url": "", "icon": "ri-instagram-line" },
+    { "label": "TikTok", "url": "", "icon": "ri-tiktok-fill" },
+    { "label": "Facebook", "url": "", "icon": "ri-facebook-circle-fill" }
+  ],
+  "forms": { "web3formsKey": "" }
+}

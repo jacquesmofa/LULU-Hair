@@ -1,0 +1,161 @@
+name: 🚀 Build and Deploy — Lulu Hair
+
+# How it works (plain words):
+# - Every change pushed to main is built. If the build fails, nothing is uploaded.
+# - Where it goes depends on the repo variable DEPLOY_TARGET:
+#     preview              -> https://luluhair.ca/preview/   (hidden from Google)
+#     production (default) -> https://luluhair.ca/           (the live site)
+# - "Run workflow" (Actions tab) lets you pick preview or production by hand.
+# - After uploading, the workflow opens the site and checks the new version is really there.
+# - Pull requests are only built (a safety check), never uploaded.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Where to publish
+        type: choice
+        options: [default, preview, production]
+        default: default
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false # queue back-to-back saves instead of cutting an upload short
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || 'https://luluhair.ca' }}
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: 🚚 Checkout code
+        uses: actions/checkout@v5
+
+      - name: 🎯 Decide where this goes
+        id: target
+        env:
+          INPUT: ${{ github.event.inputs.target }}
+          CHOICE: ${{ vars.DEPLOY_TARGET || secrets.DEPLOY_TARGET || 'production' }} # works as a Variable or a Secret
+        run: |
+          T="$INPUT"
+          if [ -z "$T" ] || [ "$T" = "default" ]; then T="$CHOICE"; fi
+          T=$(echo "$T" | tr -d '[:space:]' | tr '[:upper:]' '[:lower:]')
+          if [ "${{ github.event_name }}" = "pull_request" ]; then T="none"; fi
+          # outputs use short codes (live/pv) so GitHub never hides them as secret values
+          case "$T" in
+            production|live) echo "mode=live" >> "$GITHUB_OUTPUT"; echo "base=/" >> "$GITHUB_OUTPUT"; echo "dir=./" >> "$GITHUB_OUTPUT"; echo "url=$SITE_URL/" >> "$GITHUB_OUTPUT"; echo "### Target: LIVE site" >> "$GITHUB_STEP_SUMMARY" ;;
+            preview) echo "mode=pv" >> "$GITHUB_OUTPUT"; echo "base=/preview/" >> "$GITHUB_OUTPUT"; echo "dir=./preview/" >> "$GITHUB_OUTPUT"; echo "url=$SITE_URL/preview/" >> "$GITHUB_OUTPUT"; echo "### Target: preview" >> "$GITHUB_STEP_SUMMARY" ;;
+            none) echo "mode=none" >> "$GITHUB_OUTPUT"; echo "base=/" >> "$GITHUB_OUTPUT" ;;
+            *) echo "::error::DEPLOY_TARGET must be preview or production"; exit 1 ;;
+          esac
+
+      - name: 🏗️ Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: 📦 Install exact dependency versions
+        run: npm ci
+
+      - name: 🧩 Check the website-editor configs match the content files
+        run: npm run cms:check
+
+      - name: 🔨 Build
+        env:
+          BASE_PATH: ${{ steps.target.outputs.base }}
+        run: npm run build
+
+      - name: 🔑 Add editor GitHub sign-in settings (secrets never go in the repo)
+        env:
+          CMS_GITHUB_CLIENT_ID: ${{ secrets.CMS_GITHUB_CLIENT_ID }}
+          CMS_GITHUB_CLIENT_SECRET: ${{ secrets.CMS_GITHUB_CLIENT_SECRET }}
+        run: |
+          if [ -z "$CMS_GITHUB_CLIENT_ID" ] || [ -z "$CMS_GITHUB_CLIENT_SECRET" ]; then
+            echo "Editor GitHub sign-in secrets not set; skipping (token sign-in and Pages CMS still work)."
+            exit 0
+          fi
+          node -e '
+            const b64 = Buffer.from(JSON.stringify({
+              client_id: process.env.CMS_GITHUB_CLIENT_ID,
+              client_secret: process.env.CMS_GITHUB_CLIENT_SECRET,
+            })).toString("base64");
+            require("fs").writeFileSync("out/api/oauth-config.php",
+              "<?php\nreturn json_decode(base64_decode(\x27" + b64 + "\x27), true);\n");
+          '
+          echo "Editor sign-in settings written."
+
+      - name: 🙈 Preview only — point routing at /preview/ and hide it from Google
+        if: steps.target.outputs.mode == 'pv'
+        run: |
+          sed -i 's#RewriteBase /#RewriteBase /preview/#; s#RewriteRule \^ /index.html#RewriteRule ^ /preview/index.html#' out/.htaccess
+          printf '\n<IfModule mod_headers.c>\n  Header set X-Robots-Tag "noindex, nofollow"\n</IfModule>\n' >> out/.htaccess
+          cat out/.htaccess | grep -n "preview\|Robots"
+
+      - name: 🔐 Check FTP secrets are set
+        id: secrets
+        if: steps.target.outputs.mode != 'none'
+        env:
+          S: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          if [ -z "$S" ] || [ -z "$U" ] || [ -z "$P" ]; then
+            echo "::warning::FTP secrets are not set yet — the build passed but nothing was uploaded. See docs/DEPLOY.md."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            case "$S" in *://*|*/*|*" "*) echo "::error::FTP_SERVER must be only the host name: gator3095.hostgator.com (no ftp://, no folder, no spaces)"; exit 1;; esac
+            if ! getent hosts "$S" >/dev/null; then
+              if [ "$S" = "gator3095.hostgator.com" ]; then
+                echo "::error::FTP_SERVER is spelled correctly but gator3095.hostgator.com does not resolve from GitHub. Set FTP_SERVER to the IP 198.57.243.38 instead."
+              elif getent hosts gator3095.hostgator.com >/dev/null; then
+                echo "::error::FTP_SERVER has a typo (${#S} characters, not found). Re-type it exactly: gator3095.hostgator.com"
+              else
+                echo "::error::FTP_SERVER not found, and gator3095.hostgator.com does not resolve from GitHub either. Set FTP_SERVER to the IP 198.57.243.38."
+              fi
+              exit 1
+            fi
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 📂 Upload to the hosting (FTP)
+        if: steps.secrets.outputs.ok == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }} # set repo variable FTP_PROTOCOL=ftp only if ftps fails
+          local-dir: ./out/
+          # The FTP account's home must be the site's folder (on HostGator: /home3/<cpanel-user>/<domain>)
+          server-dir: ${{ steps.target.outputs.dir }}
+          exclude: |
+            **/*.map
+            **/.gitkeep
+
+      - name: ✅ Check the new version is live
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          ASSET=$(grep -o 'assets/index-[^"]*\.js' out/index.html | head -1)
+          URL="${{ steps.target.outputs.url }}"
+          for i in 1 2 3 4 5 6; do
+            if curl -fsSL -H 'Cache-Control: no-cache' "$URL?v=${GITHUB_SHA::7}" | grep -q "$ASSET"; then
+              echo "✅ $URL is serving this build ($ASSET)"
+              echo "✅ Live check passed: $URL" >> "$GITHUB_STEP_SUMMARY"
+              # a deep link must also load (React routing works)
+              curl -fsS -o /dev/null "${URL}about" && echo "✅ deep link ${URL}about loads"
+              # the main site must still answer, whatever was deployed
+              CODE=$(curl -s -o /dev/null -w '%{http_code}' "$SITE_URL/")
+              echo "Main site $SITE_URL/ answers HTTP $CODE" | tee -a "$GITHUB_STEP_SUMMARY"
+              [ "$CODE" = "200" ] || { echo "::error::Main site $SITE_URL/ answers HTTP $CODE"; exit 1; }
+              exit 0
+            fi
+            echo "Not visible yet, retrying in 10s ($i/6)"; sleep 10
+          done
+          echo "::error::Uploaded, but $URL does not show the new build. Check the FTP account's folder (docs/DEPLOY.md, step 1)."
+          exit 1

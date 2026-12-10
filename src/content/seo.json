@@ -1,0 +1,190 @@
+{
+  "site": {
+    "name": "Lulu Hair",
+    "short": "Lulu Hair",
+    "url": "https://luluhair.ca",
+    "description": "Knotless, boho braids, twists, stitch braids, perruques : Lulu Hair crée vos coiffures afro avec soin, à Montréal et à Brampton. Réservez en ligne.",
+    "image": "https://luluhair.ca/social/lulu-hair-share.jpg",
+    "imageAlt": "Lulu Hair: tresses, perruques, extensions. Belle Confiance Toujours.",
+    "locale": "fr_CA",
+    "localeAlternate": "en_CA"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "title": "Lulu Hair | Tresses et coiffures afro à Montréal & Brampton",
+      "description": "Knotless, boho braids, twists, stitch braids, perruques : Lulu Hair crée vos coiffures afro avec soin, à Montréal et à Brampton. Réservez en ligne.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en"
+      }
+    },
+    {
+      "path": "/en",
+      "title": "Lulu Hair | Afro braiding salon in Montréal & Brampton",
+      "description": "Knotless, boho braids, twists, stitch braids and wigs: Lulu Hair creates your Afro styles with patience and precision in Montréal and Brampton. Book online.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/"
+      }
+    },
+    {
+      "path": "/services",
+      "title": "Styles & prix | Lulu Hair, tresses à Montréal",
+      "description": "Tous les styles de Lulu Hair avec durée et prix : knotless dès 100 $, boho braids, stitch braids, Fulani, twists, miracle knots, faux locs, perruques.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/services"
+      }
+    },
+    {
+      "path": "/en/services",
+      "title": "Styles & prices | Lulu Hair, braids in Montréal",
+      "description": "Every Lulu Hair style with time and price: knotless from $100, boho braids, stitch braids, Fulani, twists, miracle knots, faux locs and wigs.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/services"
+      }
+    },
+    {
+      "path": "/reserver",
+      "title": "Réserver | Lulu Hair",
+      "description": "Réservez votre coiffure chez Lulu Hair en trois étapes : choisissez votre style, voyez la durée et le prix, puis votre date et votre heure en ligne.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/book"
+      }
+    },
+    {
+      "path": "/en/book",
+      "title": "Book | Lulu Hair",
+      "description": "Book your style at Lulu Hair in three steps: choose your style, see the time and price, then pick your date and time online. Montréal and Brampton.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/reserver"
+      }
+    },
+    {
+      "path": "/galerie",
+      "title": "Galerie | Lulu Hair",
+      "description": "Boho braids, knotless, twists, stitch braids : découvrez les coiffures réalisées par Lulu Hair dans son salon de Montréal. Inspirez-vous, puis réservez.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/gallery"
+      }
+    },
+    {
+      "path": "/en/gallery",
+      "title": "Gallery | Lulu Hair",
+      "description": "Boho braids, knotless, twists, stitch braids: see the styles Lulu Hair creates in her Montréal salon. Get inspired, then book your own appointment.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/galerie"
+      }
+    },
+    {
+      "path": "/a-propos",
+      "title": "À propos | Lucrece, styliste de Lulu Hair",
+      "description": "Lulu Hair est le salon de Lucrece, styliste spécialisée dans toutes les coiffures afro : tresses, twists, perruques et extensions, à Montréal et Brampton.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/about"
+      }
+    },
+    {
+      "path": "/en/about",
+      "title": "About | Lucrece, the stylist of Lulu Hair",
+      "description": "Lulu Hair is the salon of Lucrece, a stylist who specializes in all Afro hairstyles: braids, twists, wigs and extensions, in Montréal and Brampton.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/a-propos"
+      }
+    },
+    {
+      "path": "/entretien",
+      "title": "Entretien des tresses | Lulu Hair",
+      "description": "Conseils pour faire durer vos tresses, twists et perruques : la nuit, le cuir chevelu, le lavage, les boucles et le bon moment pour défaire votre coiffure.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/hair-care"
+      }
+    },
+    {
+      "path": "/en/hair-care",
+      "title": "Braid care tips | Lulu Hair",
+      "description": "Tips to make your braids, twists and wigs last: at night, your scalp, washing, curls, and the right time to take your protective style down.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/entretien"
+      }
+    },
+    {
+      "path": "/contact",
+      "title": "Contact | Lulu Hair, Montréal & Brampton",
+      "description": "Écrivez à Lulu Hair sur WhatsApp, appelez le (438) 282-7441 ou envoyez un message. Salon au 5629, rue Sherbrooke Ouest, Montréal, et à Brampton.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/contact"
+      }
+    },
+    {
+      "path": "/en/contact",
+      "title": "Contact | Lulu Hair, Montréal & Brampton",
+      "description": "Message Lulu Hair on WhatsApp, call (438) 282-7441 or send a message. Salon at 5629 Sherbrooke Street West, Montréal, and in Brampton.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/contact"
+      }
+    },
+    {
+      "path": "/confidentialite",
+      "title": "Confidentialité | Lulu Hair",
+      "description": "Comment Lulu Hair traite les informations que vous transmettez sur ce site : aucun traceur publicitaire, aucune vente de données, vos droits d'accès.",
+      "lang": "fr-CA",
+      "locale": "fr_CA",
+      "alternate": {
+        "lang": "en-CA",
+        "path": "/en/privacy"
+      }
+    },
+    {
+      "path": "/en/privacy",
+      "title": "Privacy | Lulu Hair",
+      "description": "How Lulu Hair handles the information you share through this website: no advertising trackers, no selling of data, and your rights to see or delete it.",
+      "lang": "en-CA",
+      "locale": "en_CA",
+      "alternate": {
+        "lang": "fr-CA",
+        "path": "/confidentialite"
+      }
+    }
+  ]
+}

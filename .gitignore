@@ -1,0 +1,7 @@
+node_modules/
+out/
+dist/
+*.zip
+.DS_Store
+.env
+public/api/oauth-config.php

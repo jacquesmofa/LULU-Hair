@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLabel": "Français",
+    "switchShort": "FR",
+    "switchAria": "Lire cette page en français"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Styles & prices",
+    "book": "Book",
+    "gallery": "Gallery",
+    "about": "About",
+    "care": "Hair care",
+    "contact": "Contact",
+    "cta": "Book now",
+    "privacy": "Privacy"
+  },
+  "common": {
+    "from": "from",
+    "quote": "By quote",
+    "book": "Book",
+    "bookThis": "Book this style",
+    "askQuote": "Ask for a quote",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "email": "Email",
+    "duration": "Time",
+    "price": "Price",
+    "options": "Options & adjustments",
+    "seeAll": "See all styles",
+    "back": "Back",
+    "hours": "Hours",
+    "open": "Open",
+    "directions": "Directions",
+    "comingSoon": "",
+    "styles": "styles",
+    "priceNote": "Prices in Canadian dollars, as shown at booking. The final price depends on the size, length and options you choose."
+  },
+  "home": {
+    "eyebrow": "Afro braiding salon · Montréal & Brampton",
+    "title1": "The art of braiding,",
+    "title2": "signed Lulu.",
+    "text": "Knotless, boho braids, twists, stitch braids, wigs: Afro styles done with patience and precision. You leave beautiful and confident. Always.",
+    "primary": "Book my style",
+    "secondary": "Styles & prices",
+    "ribbon": [
+      "Knotless braids",
+      "Boho braids",
+      "French curls",
+      "Stitch braids",
+      "Fulani",
+      "Marley twists",
+      "Kinky twists",
+      "Miracle knots",
+      "Faux locs",
+      "Wigs",
+      "Sew-ins"
+    ],
+    "introEyebrow": "Lulu Hair",
+    "introTitle": "More than a hairstyle. A work of art.",
+    "introText": [
+      "At Lulu Hair every braid is placed with care. Lucrece, the stylist behind Lulu Hair, specializes in all types of Afro hairstyles: braids, twists, wigs and extensions.",
+      "Clean parts, gentle tension and a finish that lasts: that's the difference you see, and feel, when you leave the chair."
+    ],
+    "introLink": "Meet Lulu",
+    "finderEyebrow": "Styles & prices",
+    "finderTitle": "Find your style.",
+    "finderText": "Browse the styles, compare times and prices, then book in seconds.",
+    "finderAll": "All",
+    "stepsEyebrow": "Booking",
+    "stepsTitle": "Booking is as simple as a braid.",
+    "steps": [
+      {
+        "t": "Choose your style",
+        "d": "Browse the categories and pick the style, size and options that feel like you."
+      },
+      {
+        "t": "Pick your time",
+        "d": "Choose the date and time that suit you in Lulu's online calendar."
+      },
+      {
+        "t": "Sit back",
+        "d": "On the day, relax: Lulu takes care of the rest. You leave ready to shine."
+      }
+    ],
+    "reviewEyebrow": "What clients say about Lulu",
+    "locEyebrow": "Where to find us",
+    "locTitle": "Two cities, one signature.",
+    "finalTitle": "Ready for your next style?",
+    "finalText": "Choose your style and book your spot online, or message Lulu on WhatsApp with any question."
+  },
+  "services": {
+    "eyebrow": "Styles & prices",
+    "title": "The style menu.",
+    "text": "All of Lulu's styles with their time and price. Choose a category, open a style to see its options, then book.",
+    "quoteText": "Every project is unique: send a photo of your inspiration on WhatsApp and Lulu will reply with a price.",
+    "jump": "Jump to"
+  },
+  "book": {
+    "eyebrow": "Book",
+    "title": "Your appointment, in three steps.",
+    "text": "Choose your style, see the time and price, then your date and time. Simple, quick, no surprises.",
+    "step1": "Category",
+    "step2": "Style",
+    "step3": "Date & time",
+    "chooseCat": "Which family of styles?",
+    "chooseStyle": "Which style?",
+    "summary": "Your choice",
+    "change": "Change",
+    "location": "Salon",
+    "pickTime": "Choose date and time",
+    "openNew": "Open the calendar in a new tab",
+    "calendarTitle": "Lulu's online calendar",
+    "calendarNote": "Pick your time slot below. Your booking is confirmed by Lulu's online calendar.",
+    "waText": "Hi Lulu! I'd like to book:",
+    "waLocation": "Salon",
+    "quoteTitle": "This style is booked by quote.",
+    "quoteText": "Send Lulu a photo of your inspiration and your availability: she'll reply with a price and a time.",
+    "help": "A question before you book?",
+    "helpText": "Message Lulu on WhatsApp or give her a call: she'll advise you on style, size and length.",
+    "bramptonNote": "For Brampton, message Lulu on WhatsApp for the address and availability."
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Lulu's work.",
+    "text": "Boho, knotless, twists, stitch braids… A look at the styles created in the salon.",
+    "all": "All",
+    "open": "Enlarge photo"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Lucrece, the hands behind Lulu Hair.",
+    "text": "Lulu Hair is the salon of Lucrece, a stylist who specializes in all types of Afro hairstyles: braids, twists, wigs and extensions, in Montréal and Brampton.",
+    "storyTitle": "Beauty, a passion.",
+    "story": [
+      "For Lulu, doing hair is far more than a job. Every client arrives with a story, a wish and a hair texture of her own, and leaves with a style designed for her.",
+      "Light knotless braids, curly boho braids, stitch braids with hand-drawn designs, twists, wigs: Lulu masters the whole range of Afro styles, and takes the time it takes for a flawless result."
+    ],
+    "valuesTitle": "What makes the Lulu signature.",
+    "values": [
+      {
+        "t": "Beautiful",
+        "d": "Clean finishes, precise parts and styles that bring out your face and your personality."
+      },
+      {
+        "t": "Confident",
+        "d": "Listening, honest advice on size and length, and gentle tension that respects your scalp."
+      },
+      {
+        "t": "Always",
+        "d": "A style that holds and stays beautiful, with care tips to make it last."
+      }
+    ],
+    "quoteIntro": "A client said it better than we could:"
+  },
+  "care": {
+    "eyebrow": "Hair care",
+    "title": "Make your style last.",
+    "text": "A few simple habits to keep your braids, twists and wigs beautiful for longer, and to protect your natural hair.",
+    "sections": [
+      {
+        "t": "At night",
+        "items": [
+          "Sleep with a satin scarf or bonnet, or on a satin pillowcase: less friction, less frizz.",
+          "Tie long braids in a loose bun or low ponytail to avoid tangles."
+        ]
+      },
+      {
+        "t": "Your scalp",
+        "items": [
+          "Lightly moisturize your scalp with a light oil or mist, without soaking the roots.",
+          "If it itches, pat rather than scratch."
+        ]
+      },
+      {
+        "t": "Washing",
+        "items": [
+          "Clean your scalp with diluted shampoo, working between the parts, then rinse well.",
+          "Dry thoroughly (microfibre towel, then air dry): braids that stay damp hold odours."
+        ]
+      },
+      {
+        "t": "Curls (boho, French curl)",
+        "items": [
+          "Detangle curls with your fingers, never a brush.",
+          "A light mousse or gel brings curl definition back in seconds."
+        ]
+      },
+      {
+        "t": "Wigs",
+        "items": [
+          "Store your wig on a foam head or in a net, away from heat.",
+          "For a full wash, treatment and restyle, book a wig revamp with Lulu."
+        ]
+      },
+      {
+        "t": "When to take it down",
+        "items": [
+          "Don't keep a protective style in too long: new growth ends up pulling on the roots.",
+          "Take it down gently, then detangle and moisturize your natural hair before your next install."
+        ]
+      }
+    ],
+    "note": "These tips are general. For advice on your own hair type, ask Lulu at your appointment."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your next style.",
+    "text": "A question about a style, a size or a price? Message Lulu on WhatsApp, give her a call or send a message.",
+    "formTitle": "Send a message",
+    "choices": [
+      "A booking",
+      "A quote (wig, sew-in, event)",
+      "A question about a style",
+      "Other"
+    ],
+    "choiceLabel": "My message is about",
+    "note": "When you send, your email app opens with your message ready. No information is stored on this website.",
+    "mapButton": "Show the map",
+    "mapNote": "The map is provided by Google Maps."
+  },
+  "form": {
+    "name": "Your name",
+    "email": "Email",
+    "phone": "Phone (optional)",
+    "message": "Your message",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "Thank you! Your message is on its way. Lulu will reply very soon.",
+    "sentEmailApp": "Your email app is open with your message ready: press Send to deliver it to Lulu.",
+    "unavailable": ""
+  },
+  "footer": {
+    "blurb": "Afro braiding salon in Montréal and Brampton. Braids, twists, wigs and extensions, done with patience and precision.",
+    "explore": "Explore",
+    "visit": "Visit us",
+    "rights": "All rights reserved."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "sections": [
+      {
+        "h": "What this website collects",
+        "p": "This website uses no advertising trackers and sells no data. When you write to us, we receive only what you choose to send: your name, email and message."
+      },
+      {
+        "h": "Bookings",
+        "p": "Bookings are made in Lulu's online calendar (Setmore), which applies its own privacy policy. WhatsApp messages are governed by WhatsApp."
+      },
+      {
+        "h": "Map",
+        "p": "The Google map only loads if you click \"Show the map\"."
+      },
+      {
+        "h": "Your rights",
+        "p": "You can ask us at any time to see, correct or delete the information you have sent us: lucresstientcheu0@gmail.com."
+      }
+    ]
+  },
+  "notfound": {
+    "title": "This page came undone.",
+    "text": "The page you're looking for doesn't exist or has moved.",
+    "cta": "Back to home"
+  }
+}

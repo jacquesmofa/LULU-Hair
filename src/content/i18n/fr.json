@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "skip": "Aller au contenu",
+    "menu": "Menu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "switchLabel": "English",
+    "switchShort": "EN",
+    "switchAria": "Read this page in English"
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Styles & prix",
+    "book": "Réserver",
+    "gallery": "Galerie",
+    "about": "À propos",
+    "care": "Entretien",
+    "contact": "Contact",
+    "cta": "Réserver",
+    "privacy": "Confidentialité"
+  },
+  "common": {
+    "from": "dès",
+    "quote": "Sur devis",
+    "book": "Réserver",
+    "bookThis": "Réserver ce style",
+    "askQuote": "Demander un devis",
+    "whatsapp": "WhatsApp",
+    "call": "Appeler",
+    "email": "Écrire",
+    "duration": "Durée",
+    "price": "Prix",
+    "options": "Options & ajustements",
+    "seeAll": "Voir tous les styles",
+    "back": "Retour",
+    "hours": "Heures",
+    "open": "Ouvert de",
+    "directions": "Itinéraire",
+    "comingSoon": "",
+    "styles": "styles",
+    "priceNote": "Prix en dollars canadiens, tels qu'affichés à la réservation. Le prix final dépend de la taille, de la longueur et des options choisies."
+  },
+  "home": {
+    "eyebrow": "Salon de tresses afro · Montréal & Brampton",
+    "title1": "L'art de la tresse,",
+    "title2": "signé Lulu.",
+    "text": "Knotless, boho braids, twists, stitch braids, perruques : des coiffures afro réalisées avec patience et précision. Vous repartez belle, confiante. Toujours.",
+    "primary": "Réserver mon style",
+    "secondary": "Styles & prix",
+    "ribbon": [
+      "Knotless braids",
+      "Boho braids",
+      "French curls",
+      "Stitch braids",
+      "Fulani",
+      "Marley twists",
+      "Kinky twists",
+      "Miracle knots",
+      "Faux locs",
+      "Perruques",
+      "Tissage"
+    ],
+    "introEyebrow": "Lulu Hair",
+    "introTitle": "Plus qu'une coiffure. Une œuvre.",
+    "introText": [
+      "Chez Lulu Hair, chaque tresse est posée avec soin. Lucrece, la styliste derrière Lulu Hair, se spécialise dans toutes les coiffures afro : tresses, twists, perruques et extensions.",
+      "Une raie nette, une tension douce, une finition qui dure : c'est la différence que l'on voit, et que l'on sent, en sortant du fauteuil."
+    ],
+    "introLink": "Découvrir Lulu",
+    "finderEyebrow": "Styles & prix",
+    "finderTitle": "Trouvez votre style.",
+    "finderText": "Parcourez les styles, comparez durées et prix, puis réservez en quelques secondes.",
+    "finderAll": "Tous",
+    "stepsEyebrow": "Réservation",
+    "stepsTitle": "Réserver, c'est simple comme une tresse.",
+    "steps": [
+      {
+        "t": "Choisissez votre style",
+        "d": "Parcourez les catégories et sélectionnez le style, la taille et les options qui vous ressemblent."
+      },
+      {
+        "t": "Choisissez votre moment",
+        "d": "Sélectionnez la date et l'heure qui vous conviennent dans l'agenda en ligne de Lulu."
+      },
+      {
+        "t": "Installez-vous",
+        "d": "Le jour J, détendez-vous : Lulu s'occupe du reste. Vous repartez prête à briller."
+      }
+    ],
+    "reviewEyebrow": "Ce qu'on dit de Lulu",
+    "locEyebrow": "Où nous trouver",
+    "locTitle": "Deux villes, la même signature.",
+    "finalTitle": "Prête pour votre prochaine coiffure ?",
+    "finalText": "Choisissez votre style et réservez votre place en ligne, ou écrivez à Lulu sur WhatsApp pour toute question."
+  },
+  "services": {
+    "eyebrow": "Styles & prix",
+    "title": "Le menu des styles.",
+    "text": "Tous les styles de Lulu, avec leur durée et leur prix. Choisissez une catégorie, ouvrez un style pour voir ses options, puis réservez.",
+    "quoteText": "Chaque projet est unique : envoyez une photo de votre inspiration sur WhatsApp et Lulu vous répond avec un prix.",
+    "jump": "Aller à"
+  },
+  "book": {
+    "eyebrow": "Réserver",
+    "title": "Votre rendez-vous, en trois étapes.",
+    "text": "Choisissez votre style, voyez la durée et le prix, puis votre date et votre heure. Simple, rapide, sans surprise.",
+    "step1": "Catégorie",
+    "step2": "Style",
+    "step3": "Date & heure",
+    "chooseCat": "Quelle famille de styles ?",
+    "chooseStyle": "Quel style ?",
+    "summary": "Votre choix",
+    "change": "Modifier",
+    "location": "Salon",
+    "pickTime": "Choisir la date et l'heure",
+    "openNew": "Ouvrir l'agenda dans un nouvel onglet",
+    "calendarTitle": "Agenda en ligne de Lulu",
+    "calendarNote": "Choisissez votre créneau ci-dessous. La réservation est confirmée par l'agenda en ligne de Lulu.",
+    "waText": "Bonjour Lulu ! Je souhaite réserver :",
+    "waLocation": "Salon",
+    "quoteTitle": "Ce style se réserve sur devis.",
+    "quoteText": "Envoyez à Lulu une photo de votre inspiration et vos disponibilités : elle vous répond avec un prix et un créneau.",
+    "help": "Une question avant de réserver ?",
+    "helpText": "Écrivez à Lulu sur WhatsApp ou appelez-la : elle vous conseille sur le style, la taille et la longueur.",
+    "bramptonNote": "Pour Brampton, contactez Lulu sur WhatsApp pour l'adresse et les disponibilités."
+  },
+  "gallery": {
+    "eyebrow": "Galerie",
+    "title": "Le travail de Lulu.",
+    "text": "Boho, knotless, twists, stitch braids… Un aperçu des styles créés au salon.",
+    "all": "Tous",
+    "open": "Agrandir la photo"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Lucrece, la main derrière Lulu Hair.",
+    "text": "Lulu Hair est le salon de Lucrece, styliste spécialisée dans toutes les coiffures afro : tresses, twists, perruques et extensions, à Montréal et à Brampton.",
+    "storyTitle": "La beauté, une passion.",
+    "story": [
+      "Pour Lulu, coiffer est bien plus qu'un métier. Chaque cliente arrive avec une histoire, une envie, une texture de cheveux unique, et repart avec une coiffure pensée pour elle.",
+      "Knotless braids légères, boho braids bouclées, stitch braids aux motifs dessinés, twists, perruques : Lulu maîtrise toute la palette des coiffures afro, et prend le temps qu'il faut pour que le résultat soit impeccable."
+    ],
+    "valuesTitle": "Ce qui fait la signature Lulu.",
+    "values": [
+      {
+        "t": "Belle",
+        "d": "Des finitions nettes, des raies précises, des styles qui mettent en valeur votre visage et votre personnalité."
+      },
+      {
+        "t": "Confiance",
+        "d": "Écoute, conseils honnêtes sur la taille et la longueur, et une tension douce pour respecter votre cuir chevelu."
+      },
+      {
+        "t": "Toujours",
+        "d": "Une coiffure qui tient et qui reste belle, avec des conseils d'entretien pour la faire durer."
+      }
+    ],
+    "quoteIntro": "Une cliente l'a dit mieux que nous :"
+  },
+  "care": {
+    "eyebrow": "Entretien",
+    "title": "Faites durer votre coiffure.",
+    "text": "Quelques gestes simples pour garder vos tresses, twists et perruques belles plus longtemps, et protéger vos cheveux naturels.",
+    "sections": [
+      {
+        "t": "La nuit",
+        "items": [
+          "Dormez avec un foulard ou un bonnet en satin, ou sur une taie d'oreiller en satin : moins de frottements, moins de frisottis.",
+          "Attachez les tresses longues en chignon lâche ou en queue basse pour éviter les nœuds."
+        ]
+      },
+      {
+        "t": "Le cuir chevelu",
+        "items": [
+          "Hydratez légèrement le cuir chevelu avec une huile ou une brume légère, sans saturer les racines.",
+          "En cas de démangeaisons, tapotez plutôt que gratter."
+        ]
+      },
+      {
+        "t": "Le lavage",
+        "items": [
+          "Nettoyez le cuir chevelu avec un shampoing dilué en insistant entre les raies, puis rincez bien.",
+          "Séchez soigneusement (serviette en microfibre, puis air libre) : des tresses qui restent humides gardent les odeurs."
+        ]
+      },
+      {
+        "t": "Les boucles (boho, French curl)",
+        "items": [
+          "Démêlez les boucles avec les doigts, jamais à la brosse.",
+          "Une mousse ou un gel léger ravive la définition des boucles en quelques secondes."
+        ]
+      },
+      {
+        "t": "Les perruques",
+        "items": [
+          "Rangez la perruque sur une tête en polystyrène ou dans un filet, à l'abri de la chaleur.",
+          "Pour un lavage, un soin et un recoiffage complets, pensez à la remise à neuf chez Lulu."
+        ]
+      },
+      {
+        "t": "Quand défaire ?",
+        "items": [
+          "Ne gardez pas une coiffure protectrice trop longtemps : la repousse finit par tirer sur les racines.",
+          "Défaites délicatement, démêlez et hydratez vos cheveux naturels avant la prochaine pose."
+        ]
+      }
+    ],
+    "note": "Ces conseils sont généraux. Pour votre type de cheveux, demandez conseil à Lulu lors de votre rendez-vous."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Parlons de votre prochaine coiffure.",
+    "text": "Une question sur un style, une taille, un prix ? Écrivez à Lulu sur WhatsApp, appelez-la ou envoyez-lui un message.",
+    "formTitle": "Envoyer un message",
+    "choices": [
+      "Une réservation",
+      "Un devis (perruque, tissage, événement)",
+      "Une question sur un style",
+      "Autre"
+    ],
+    "choiceLabel": "Mon message concerne",
+    "note": "En envoyant, votre application de courriel s'ouvre avec votre message déjà rédigé. Aucune information n'est conservée sur ce site.",
+    "mapButton": "Afficher la carte",
+    "mapNote": "La carte est fournie par Google Maps."
+  },
+  "form": {
+    "name": "Votre nom",
+    "email": "Courriel",
+    "phone": "Téléphone (facultatif)",
+    "message": "Votre message",
+    "send": "Envoyer",
+    "sending": "Envoi…",
+    "sent": "Merci ! Votre message est envoyé. Lulu vous répond très vite.",
+    "sentEmailApp": "Votre application de courriel est ouverte avec votre message : appuyez sur Envoyer pour le transmettre à Lulu.",
+    "unavailable": ""
+  },
+  "footer": {
+    "blurb": "Salon de tresses et coiffures afro à Montréal et à Brampton. Tresses, twists, perruques et extensions, réalisées avec patience et précision.",
+    "explore": "Explorer",
+    "visit": "Nous rendre visite",
+    "rights": "Tous droits réservés."
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "sections": [
+      {
+        "h": "Ce que ce site recueille",
+        "p": "Ce site n'utilise aucun traceur publicitaire et ne vend aucune donnée. Lorsque vous nous écrivez, nous recevons uniquement ce que vous choisissez de nous transmettre : votre nom, votre courriel et votre message."
+      },
+      {
+        "h": "Réservations",
+        "p": "Les réservations se font dans l'agenda en ligne de Lulu (Setmore), qui applique sa propre politique de confidentialité. Les messages WhatsApp sont régis par WhatsApp."
+      },
+      {
+        "h": "Carte",
+        "p": "La carte Google Maps ne se charge que si vous cliquez sur « Afficher la carte »."
+      },
+      {
+        "h": "Vos droits",
+        "p": "Vous pouvez nous demander à tout moment de consulter, corriger ou supprimer les informations que vous nous avez transmises : lucresstientcheu0@gmail.com."
+      }
+    ]
+  },
+  "notfound": {
+    "title": "Cette page s'est défaite.",
+    "text": "La page que vous cherchez n'existe pas ou a changé d'adresse.",
+    "cta": "Retour à l'accueil"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "photos": [
+    {
+      "src": "/media/lulu/boho-curly-braids.webp",
+      "cat": "boho",
+      "alt": {
+        "fr": "Longues boho braids bouclées aux reflets caramel",
+        "en": "Long curly boho braids with caramel highlights"
+      }
+    },
+    {
+      "src": "/media/lulu/stitch-design-cornrows.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Nattes collées en motifs courbes et baby hair sculptés",
+        "en": "Curved design cornrows with sculpted baby hair"
+      }
+    },
+    {
+      "src": "/media/lulu/french-curl-braids.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Fines tresses brunes aux pointes bouclées caramel",
+        "en": "Fine brown braids with caramel curly ends"
+      }
+    },
+    {
+      "src": "/media/lulu/kinky-twists-updo.webp",
+      "cat": "twists",
+      "alt": {
+        "fr": "Twists bouclées relevées en chignon, raies carrées nettes",
+        "en": "Curly twists in a high bun with neat square parts"
+      }
+    },
+    {
+      "src": "/media/lulu/jumbo-box-braids.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Grosses box braids noires, raies en losanges",
+        "en": "Large black box braids with diamond parts"
+      }
+    },
+    {
+      "src": "/media/lulu/marley-twists-long.webp",
+      "cat": "twists",
+      "alt": {
+        "fr": "Longues Marley twists brun foncé",
+        "en": "Long dark brown Marley twists"
+      }
+    }
+  ]
+}
