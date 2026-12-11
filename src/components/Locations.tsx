@@ -3,12 +3,12 @@ import site from '../content/site.json';
 import { useLang } from '../lib/i18n';
 import { waHref } from '../lib/booking';
 
-/** The two salons, and Lulu's home visits. Brampton's address is shown once Lulu gives it; until then visitors ask on WhatsApp. */
+/** The salons (Montréal, Longueuil, Brampton), and Lulu's home visits. Brampton's address is shown once Lulu gives it; until then visitors ask on WhatsApp. */
 export default function Locations({ withMap = false }: { withMap?: boolean }) {
   const { t, lang } = useLang();
   const [map, setMap] = useState(false);
   return (
-    <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
       {site.locations.map((l, k) => (
         <li key={l.id} className="card relative overflow-hidden p-8 md:p-10" data-reveal data-reveal-delay={String(k)}>
           <span className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-lilac" aria-hidden="true" />
@@ -43,7 +43,7 @@ export default function Locations({ withMap = false }: { withMap?: boolean }) {
           )}
         </li>
       ))}
-      <li className="card relative overflow-hidden bg-plum p-8 text-porcelain md:p-10" data-reveal data-reveal-delay="2">
+      <li className="card relative overflow-hidden bg-plum p-8 text-porcelain md:p-10" data-reveal data-reveal-delay="3">
         <span className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-plum-3" aria-hidden="true" />
         <span className="relative flex h-12 w-12 items-center justify-center rounded-full bg-gold text-xl text-plum"><i className="ri-home-heart-line" aria-hidden="true" /></span>
         <h3 className="relative mt-6 text-4xl text-porcelain">{t.book.homeTitle}</h3>

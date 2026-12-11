@@ -156,7 +156,7 @@ export default function Book() {
               <div className="lg:col-span-7">
                 <fieldset>
                   <legend className="text-xs font-bold uppercase tracking-[0.24em] text-gold-deep">{t.book.location}</legend>
-                  <div className="mt-3 grid gap-3 sm:grid-cols-3">
+                  <div className="mt-3 grid grid-cols-2 gap-3 xl:grid-cols-4">
                     {site.locations.map((l) => (
                       <label key={l.id} className={`cursor-pointer rounded-2xl border-2 p-4 transition-colors ${loc === l.id ? 'border-royal bg-lilac' : 'border-marble-line bg-white hover:border-royal/40'}`}>
                         <input type="radio" name="loc" value={l.id} checked={loc === l.id} onChange={() => { setLoc(l.id); setCalendar(false); }} className="sr-only" />
@@ -166,7 +166,7 @@ export default function Book() {
                     ))}
                     <label className={`cursor-pointer rounded-2xl border-2 p-4 transition-colors ${atHome ? 'border-royal bg-lilac' : 'border-marble-line bg-white hover:border-royal/40'}`}>
                       <input type="radio" name="loc" value="home" checked={atHome} onChange={() => { setLoc('home'); setCalendar(false); }} className="sr-only" />
-                      <span className="flex items-center gap-2 font-display text-2xl text-ink"><i className="ri-home-heart-line text-xl text-royal" aria-hidden="true" />{t.book.homeTitle}</span>
+                      <span className="flex items-center gap-2 whitespace-nowrap font-display text-xl text-ink sm:text-2xl"><i className="ri-home-heart-line text-lg text-royal" aria-hidden="true" />{t.book.homeTitle}</span>
                       <span className="mt-1 block text-sm text-mauve">{t.book.homeSub}</span>
                     </label>
                   </div>
@@ -184,7 +184,7 @@ export default function Book() {
                     <p className="mt-2 text-mauve">{t.book.homeNote}</p>
                     <a href={waHref(lang, waMsg)} target="_blank" rel="noopener noreferrer" className="btn-royal mt-6">{t.book.homeCta} <i className="ri-whatsapp-line" aria-hidden="true" /></a>
                   </div>
-                ) : location.address ? (
+                ) : location.address && location.calendar ? (
                   <div className="mt-8">
                     {!calendar ? (
                       <div className="rounded-[1.75rem] border border-marble-line bg-white p-7">
@@ -206,7 +206,7 @@ export default function Book() {
                   </div>
                 ) : (
                   <div className="mt-8 rounded-[1.75rem] border border-marble-line bg-white p-7">
-                    <p className="text-mauve">{t.book.bramptonNote}</p>
+                    <p className="text-mauve">{location.address ? t.book.waBookNote : t.book.bramptonNote}</p>
                     <a href={waHref(lang, waMsg)} target="_blank" rel="noopener noreferrer" className="btn-royal mt-6">WhatsApp <i className="ri-whatsapp-line" aria-hidden="true" /></a>
                   </div>
                 )}

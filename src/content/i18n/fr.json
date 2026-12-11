@@ -41,7 +41,7 @@
     "priceNote": "Prix en dollars canadiens, tels qu'affichés à la réservation. Le prix final dépend de la taille, de la longueur et des options choisies."
   },
   "home": {
-    "eyebrow": "Tresses afro · Montréal, Brampton & à domicile",
+    "eyebrow": "Tresses afro · Montréal, Longueuil, Brampton & à domicile",
     "title1": "L'art de la tresse,",
     "title2": "signé Lulu.",
     "text": "Knotless, boho braids, twists, stitch braids, perruques : des coiffures afro réalisées avec patience et précision. Vous repartez belle, confiante. Toujours.",
@@ -126,10 +126,11 @@
     "quoteText": "Envoyez à Lulu une photo de votre inspiration et vos disponibilités : elle vous répond avec un prix et un créneau.",
     "help": "Une question avant de réserver ?",
     "helpText": "Écrivez à Lulu sur WhatsApp ou appelez-la : elle vous conseille sur le style, la taille et la longueur.",
+    "waBookNote": "À ce salon, Lulu prend les rendez-vous sur WhatsApp. Envoyez-lui le style choisi et vos disponibilités : elle confirme le créneau avec vous.",
     "bramptonNote": "Pour Brampton, contactez Lulu sur WhatsApp pour l'adresse et les disponibilités.",
     "homeTitle": "À domicile",
     "homeSub": "Lulu vient chez vous",
-    "homeNote": "Lulu se déplace chez vous pour vous coiffer. Envoyez-lui le style choisi, votre ville et vos disponibilités sur WhatsApp : elle confirme le rendez-vous avec vous.",
+    "homeNote": "Lulu se déplace chez vous pour vous coiffer. Frais de déplacement : 20 $ à Montréal et à Longueuil ; pour les villes voisines, selon la distance. Envoyez-lui le style choisi, votre ville et vos disponibilités sur WhatsApp : elle confirme le rendez-vous avec vous.",
     "homeCta": "Réserver à domicile",
     "homeWa": "Je souhaite être coiffée à domicile. Ma ville : … Mes disponibilités : …"
   },
@@ -143,7 +144,7 @@
   "about": {
     "eyebrow": "À propos",
     "title": "Lucrece, la main derrière Lulu Hair.",
-    "text": "Lulu Hair est le salon de Lucrece, styliste spécialisée dans toutes les coiffures afro : tresses, twists, perruques et extensions, à Montréal et à Brampton.",
+    "text": "Lulu Hair est le salon de Lucrece, styliste spécialisée dans toutes les coiffures afro : tresses, twists, perruques et extensions, à Montréal, à Longueuil et à Brampton.",
     "storyTitle": "La beauté, une passion.",
     "story": [
       "Pour Lulu, coiffer est bien plus qu'un métier. Chaque cliente arrive avec une histoire, une envie, une texture de cheveux unique, et repart avec une coiffure pensée pour elle.",
@@ -244,7 +245,7 @@
     "unavailable": ""
   },
   "footer": {
-    "blurb": "Salon de tresses et coiffures afro à Montréal et à Brampton. Tresses, twists, perruques et extensions, réalisées avec patience et précision.",
+    "blurb": "Salon de tresses et coiffures afro à Montréal, Longueuil et Brampton. Tresses, twists, perruques et extensions, réalisées avec patience et précision.",
     "explore": "Explorer",
     "visit": "Nous rendre visite",
     "rights": "Tous droits réservés."

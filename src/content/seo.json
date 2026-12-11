@@ -3,7 +3,7 @@
     "name": "Lulu Hair",
     "short": "Lulu Hair",
     "url": "https://luluhair.ca",
-    "description": "Knotless, boho braids, twists, stitch braids, perruques : Lulu Hair crée vos coiffures afro avec soin, à Montréal et à Brampton. Réservez en ligne.",
+    "description": "Knotless, boho braids, twists, stitch braids, perruques : Lulu Hair crée vos coiffures afro avec soin, à Montréal, Longueuil et Brampton. Réservez en ligne.",
     "image": "https://luluhair.ca/social/lulu-hair-share.jpg",
     "imageAlt": "Lulu Hair: tresses, perruques, extensions. Belle Confiance Toujours.",
     "locale": "fr_CA",
@@ -12,8 +12,8 @@
   "pages": [
     {
       "path": "/",
-      "title": "Lulu Hair | Tresses et coiffures afro à Montréal & Brampton",
-      "description": "Knotless, boho braids, twists, stitch braids, perruques : Lulu Hair crée vos coiffures afro avec soin, à Montréal et à Brampton. Réservez en ligne.",
+      "title": "Lulu Hair | Tresses et coiffures afro à Montréal, Longueuil & Brampton",
+      "description": "Knotless, boho braids, twists, stitch braids, perruques : Lulu Hair crée vos coiffures afro avec soin, à Montréal, Longueuil et Brampton. Réservez en ligne.",
       "lang": "fr-CA",
       "locale": "fr_CA",
       "alternate": {
@@ -23,8 +23,8 @@
     },
     {
       "path": "/en",
-      "title": "Lulu Hair | Afro braiding salon in Montréal & Brampton",
-      "description": "Knotless, boho braids, twists, stitch braids and wigs: Lulu Hair creates your Afro styles with patience and precision in Montréal and Brampton. Book online.",
+      "title": "Lulu Hair | Afro braiding salon in Montréal, Longueuil & Brampton",
+      "description": "Knotless, boho braids, twists, stitch braids and wigs: Lulu Hair creates your Afro styles with patience and precision in Montréal, Longueuil and Brampton. Book online.",
       "lang": "en-CA",
       "locale": "en_CA",
       "alternate": {
@@ -68,7 +68,7 @@
     {
       "path": "/en/book",
       "title": "Book | Lulu Hair",
-      "description": "Book your style at Lulu Hair in three steps: choose your style, see the time and price, then pick your date and time online. Montréal and Brampton.",
+      "description": "Book your style at Lulu Hair in three steps: choose your style, see the time and price, then pick your date and time online. Montréal, Longueuil and Brampton.",
       "lang": "en-CA",
       "locale": "en_CA",
       "alternate": {
@@ -101,7 +101,7 @@
     {
       "path": "/a-propos",
       "title": "À propos | Lucrece, styliste de Lulu Hair",
-      "description": "Lulu Hair est le salon de Lucrece, styliste spécialisée dans toutes les coiffures afro : tresses, twists, perruques et extensions, à Montréal et Brampton.",
+      "description": "Lulu Hair est le salon de Lucrece, styliste spécialisée dans toutes les coiffures afro : tresses, twists, perruques et extensions, à Montréal, Longueuil et Brampton.",
       "lang": "fr-CA",
       "locale": "fr_CA",
       "alternate": {
@@ -112,7 +112,7 @@
     {
       "path": "/en/about",
       "title": "About | Lucrece, the stylist of Lulu Hair",
-      "description": "Lulu Hair is the salon of Lucrece, a stylist who specializes in all Afro hairstyles: braids, twists, wigs and extensions, in Montréal and Brampton.",
+      "description": "Lulu Hair is the salon of Lucrece, a stylist who specializes in all Afro hairstyles: braids, twists, wigs and extensions, in Montréal, Longueuil and Brampton.",
       "lang": "en-CA",
       "locale": "en_CA",
       "alternate": {
@@ -144,8 +144,8 @@
     },
     {
       "path": "/contact",
-      "title": "Contact | Lulu Hair, Montréal & Brampton",
-      "description": "Écrivez à Lulu Hair sur WhatsApp, appelez le (438) 282-7441 ou envoyez un message. Salon au 5629, rue Sherbrooke Ouest, Montréal, et à Brampton.",
+      "title": "Contact | Lulu Hair, Montréal, Longueuil & Brampton",
+      "description": "Écrivez à Lulu Hair sur WhatsApp, appelez le (438) 282-7441 ou envoyez un message. Salons à Montréal (5629, rue Sherbrooke Ouest), à Longueuil (1194, rue Joliette) et à Brampton.",
       "lang": "fr-CA",
       "locale": "fr_CA",
       "alternate": {
@@ -155,8 +155,8 @@
     },
     {
       "path": "/en/contact",
-      "title": "Contact | Lulu Hair, Montréal & Brampton",
-      "description": "Message Lulu Hair on WhatsApp, call (438) 282-7441 or send a message. Salon at 5629 Sherbrooke Street West, Montréal, and in Brampton.",
+      "title": "Contact | Lulu Hair, Montréal, Longueuil & Brampton",
+      "description": "Message Lulu Hair on WhatsApp, call (438) 282-7441 or send a message. Salons in Montréal (5629 Sherbrooke St W), Longueuil (1194 rue Joliette) and Brampton.",
       "lang": "en-CA",
       "locale": "en_CA",
       "alternate": {

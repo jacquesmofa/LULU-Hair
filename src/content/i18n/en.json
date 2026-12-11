@@ -41,7 +41,7 @@
     "priceNote": "Prices in Canadian dollars, as shown at booking. The final price depends on the size, length and options you choose."
   },
   "home": {
-    "eyebrow": "Afro braids · Montréal, Brampton & at home",
+    "eyebrow": "Afro braids · Montréal, Longueuil, Brampton & at home",
     "title1": "The art of braiding,",
     "title2": "signed Lulu.",
     "text": "Knotless, boho braids, twists, stitch braids, wigs: Afro styles done with patience and precision. You leave beautiful and confident. Always.",
@@ -126,10 +126,11 @@
     "quoteText": "Send Lulu a photo of your inspiration and your availability: she'll reply with a price and a time.",
     "help": "A question before you book?",
     "helpText": "Message Lulu on WhatsApp or give her a call: she'll advise you on style, size and length.",
+    "waBookNote": "At this salon, Lulu books appointments on WhatsApp. Send her your style and when you are free: she confirms the time with you.",
     "bramptonNote": "For Brampton, message Lulu on WhatsApp for the address and availability.",
     "homeTitle": "At home",
     "homeSub": "Lulu comes to you",
-    "homeNote": "Lulu comes to your home to do your hair. Send her your style, your city and when you are free on WhatsApp: she confirms the appointment with you.",
+    "homeNote": "Lulu comes to your home to do your hair. Travel fee: $20 in Montréal and Longueuil; for nearby cities, it depends on the distance. Send her your style, your city and when you are free on WhatsApp: she confirms the appointment with you.",
     "homeCta": "Book at home",
     "homeWa": "I would like Lulu to come to my home. My city: … When I'm free: …"
   },
@@ -143,7 +144,7 @@
   "about": {
     "eyebrow": "About",
     "title": "Lucrece, the hands behind Lulu Hair.",
-    "text": "Lulu Hair is the salon of Lucrece, a stylist who specializes in all types of Afro hairstyles: braids, twists, wigs and extensions, in Montréal and Brampton.",
+    "text": "Lulu Hair is the salon of Lucrece, a stylist who specializes in all types of Afro hairstyles: braids, twists, wigs and extensions, in Montréal, Longueuil and Brampton.",
     "storyTitle": "Beauty, a passion.",
     "story": [
       "For Lulu, doing hair is far more than a job. Every client arrives with a story, a wish and a hair texture of her own, and leaves with a style designed for her.",
@@ -244,7 +245,7 @@
     "unavailable": ""
   },
   "footer": {
-    "blurb": "Afro braiding salon in Montréal and Brampton. Braids, twists, wigs and extensions, done with patience and precision.",
+    "blurb": "Afro braiding salon in Montréal, Longueuil and Brampton. Braids, twists, wigs and extensions, done with patience and precision.",
     "explore": "Explore",
     "visit": "Visit us",
     "rights": "All rights reserved."

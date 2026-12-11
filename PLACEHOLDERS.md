@@ -29,6 +29,10 @@ Large knotless 7190007 · medium knotless 18006319 · small knotless 35272483 ·
 - **Prices**: knotless, Fulani (9 styles), boho (5), natural twists and men's cornrows now use the prices and times Lulu sent on WhatsApp (Dec 10). They replace the Mamba Setmore prices; if her Setmore page still shows old prices, she should update it there too.
 - **New styles without their own Setmore entry** (small-medium knotless, 8 Fulani styles, small-medium boho): "Pick a time" opens her general Setmore calendar. Add each style in Setmore and put its id in `services.json > setmore`.
 - **Fulani options**: her message is cut after "curl …"; only "middle back − $25" and "waist or butt length optional" are shown. Ask for the rest.
-- **Knotless "Include extension (+$30)"** is shown as "Extensions included: + $30". Confirm the meaning.
-- **At-home service**: added as a third booking choice (WhatsApp request). Confirm the area she travels to and any travel fee before showing them.
-- **Her portrait** (home intro, About) comes from her WhatsApp photo; a sharper original would be better.
+- **Knotless extensions**: CONFIRMED (Dec 11): Lulu supplies the extensions for + $30. Shown as "Extensions fournies par Lulu : + 30 $".
+- **At-home service**: CONFIRMED (Dec 11): travel fee $20 in Montréal and Longueuil; nearby cities depend on the distance. Shown on the booking page and the locations cards.
+- **Her portrait** (home intro, About) comes from her WhatsApp photo; Lulu approved using it (Dec 11). A sharper original would still be better.
+
+## Dec 11 update 2
+- **Longueuil salon added**: Salon Le Bon Sens, 1194, rue Joliette, Longueuil (QC) J4K 4W1 (address from Lulu). Bookings there go through WhatsApp, because her Setmore calendar is Mamba Salon's (Montréal). If she gets a calendar for Longueuil, set `calendar: true` for that location in site.json.
+- Still to send: her Setmore prices updated, and a Setmore entry for each new style.

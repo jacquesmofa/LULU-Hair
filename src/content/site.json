@@ -1,9 +1,15 @@
 {
   "name": "Lulu Hair",
   "owner": "Lucrece",
-  "tagline": { "fr": "Belle. Confiance. Toujours.", "en": "Beautiful. Confident. Always." },
+  "tagline": {
+    "fr": "Belle. Confiance. Toujours.",
+    "en": "Beautiful. Confident. Always."
+  },
   "signature": "Belle Confiance Toujours",
-  "services": { "fr": "Tresses • Perruques • Extensions", "en": "Braids • Wigs • Hair extensions" },
+  "services": {
+    "fr": "Tresses • Perruques • Extensions",
+    "en": "Braids • Wigs • Hair extensions"
+  },
   "contact": {
     "email": "lucresstientcheu0@gmail.com",
     "phone": "+1 (438) 282-7441",
@@ -12,7 +18,10 @@
     "mapUrl": "",
     "hours": ""
   },
-  "hours": { "fr": "8 h à 20 h", "en": "8 a.m. to 8 p.m." },
+  "hours": {
+    "fr": "8 h à 20 h",
+    "en": "8 a.m. to 8 p.m."
+  },
   "locations": [
     {
       "id": "montreal",
@@ -20,9 +29,27 @@
       "place": "Mamba Salon de Barbier",
       "address": "5629, rue Sherbrooke Ouest",
       "region": "Montréal (QC)",
-      "area": { "fr": "Notre-Dame-de-Grâce", "en": "Notre-Dame-de-Grâce" },
+      "area": {
+        "fr": "Notre-Dame-de-Grâce",
+        "en": "Notre-Dame-de-Grâce"
+      },
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=5629+Rue+Sherbrooke+Ouest+Montr%C3%A9al+QC",
-      "mapEmbed": "https://www.google.com/maps?q=5629+Rue+Sherbrooke+Ouest,+Montr%C3%A9al,+QC&output=embed"
+      "mapEmbed": "https://www.google.com/maps?q=5629+Rue+Sherbrooke+Ouest,+Montr%C3%A9al,+QC&output=embed",
+      "calendar": true
+    },
+    {
+      "id": "longueuil",
+      "city": "Longueuil",
+      "place": "Salon Le Bon Sens",
+      "address": "1194, rue Joliette",
+      "region": "Longueuil (QC) J4K 4W1",
+      "area": {
+        "fr": "",
+        "en": ""
+      },
+      "calendar": false,
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=1194+Rue+Joliette+Longueuil+QC+J4K+4W1",
+      "mapEmbed": "https://www.google.com/maps?q=1194+Rue+Joliette,+Longueuil,+QC+J4K+4W1&output=embed"
     },
     {
       "id": "brampton",
@@ -30,9 +57,13 @@
       "place": "",
       "address": "",
       "region": "Brampton (ON)",
-      "area": { "fr": "", "en": "" },
+      "area": {
+        "fr": "",
+        "en": ""
+      },
       "mapUrl": "",
-      "mapEmbed": ""
+      "mapEmbed": "",
+      "calendar": true
     }
   ],
   "booking": {
@@ -47,9 +78,23 @@
     "source": "Setmore"
   },
   "socials": [
-    { "label": "Instagram", "url": "", "icon": "ri-instagram-line" },
-    { "label": "TikTok", "url": "", "icon": "ri-tiktok-fill" },
-    { "label": "Facebook", "url": "", "icon": "ri-facebook-circle-fill" }
+    {
+      "label": "Instagram",
+      "url": "",
+      "icon": "ri-instagram-line"
+    },
+    {
+      "label": "TikTok",
+      "url": "",
+      "icon": "ri-tiktok-fill"
+    },
+    {
+      "label": "Facebook",
+      "url": "",
+      "icon": "ri-facebook-circle-fill"
+    }
   ],
-  "forms": { "web3formsKey": "" }
+  "forms": {
+    "web3formsKey": ""
+  }
 }
