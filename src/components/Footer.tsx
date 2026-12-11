@@ -3,7 +3,7 @@ import site from '../content/site.json';
 import { useLang, type RouteKey } from '../lib/i18n';
 import { contact, mailHref, socials, telHref } from '../lib/contact';
 import { waHref } from '../lib/booking';
-import Logo from './Logo';
+import Logo, { Signature } from './Logo';
 import Braid from './Braid';
 
 export default function Footer() {
@@ -16,9 +16,9 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
             <Link to={to('home')} aria-label="Lulu Hair" className="inline-block pt-3"><Logo light /></Link>
-            <p className="mt-2 text-xs font-bold uppercase tracking-[0.28em] text-gold">{site.services[lang]}</p>
+            {lang === 'fr' && <p className="mt-3 text-xs font-bold uppercase tracking-[0.28em] text-gold">{site.services[lang]}</p>}
             <p className="mt-6 max-w-sm leading-relaxed">{t.footer.blurb}</p>
-            <p className="mt-6 font-script text-4xl text-gold-bright">{site.signature}</p>
+            <Signature gold className="mt-6 h-24 w-auto" />
           </div>
           <div className="md:col-span-3">
             <h2 className="font-sans text-xs font-bold uppercase tracking-[0.28em] text-gold">{t.footer.explore}</h2>

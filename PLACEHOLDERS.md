@@ -6,7 +6,7 @@ Nothing below is shown to visitors as "to be added": missing details are simply 
 - **Brampton address** (and whether it is by appointment): the site shows "Brampton (ON)" and sends visitors to WhatsApp for the address. Add it in `site.json > locations[brampton]` (address, mapUrl, mapEmbed).
 - **Her own booking app** (Setmore free, under the Lulu Hair name): see `docs/BOOKING.md`. Until then every Book button opens her current Lulu calendar on Mamba Salon's Setmore page, style by style.
 - **Wig, sew-in and event prices**: her booking page lists braids and twists only. "Wig install", "Wig revamp", "Sew-ins & hair extensions" and "Event & bridal styling" show "By quote" and lead to WhatsApp. Send names, times and prices to put them online.
-- **Logo file** (PNG or SVG): her real logo (purple script "Lulu Hair", crowned profile, "Braids • Wigs • Hair Extensions") appears on her salon wall in the knotless photos (Dec 10). Ask her for the original file; until then the gold crown + script wordmark stands in.
+- **Logo**: DONE (Dec 10). Her vector logo and handwritten slogan are in `brand/` (originals) and `public/brand/` (web copies: header wordmark, footer light version, slogan purple/gold). Favicon/app icons use the crowned profile. Share image = her salon wall (`brand/lulu-hair-backdrop-clean-*.jpg`).
 - **Instagram / TikTok / Facebook** links (hidden until given). Her WhatsApp shows the handle @luluhairmontreal; confirm on which network.
 - **Postal code**: her WhatsApp says H4A 1W4, Mamba's Setmore page says H4A 1W5, so the site shows the street address without a postal code.
 - **Opening days**: WhatsApp says 8 a.m. to 8 p.m.; the site shows "8 h à 20 h" without days.

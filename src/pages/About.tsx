@@ -5,6 +5,7 @@ import Heading from '../components/Heading';
 import Img from '../components/Img';
 import { Crown } from '../components/Logo';
 import { useLang } from '../lib/i18n';
+import { Signature } from '../components/Logo';
 
 export default function About() {
   const { t, lang, to } = useLang();
@@ -17,10 +18,10 @@ export default function About() {
           <div className="lg:col-span-6">
             <Heading heading={a.storyTitle} />
             {a.story.map((p, k) => <p key={k} className="mt-6 text-lg leading-relaxed text-mauve" data-reveal data-reveal-delay={String(k + 1)}>{p}</p>)}
-            <p className="mt-8 font-script text-5xl text-royal" data-reveal>{site.signature}</p>
+            <div className="mt-8" data-reveal><Signature className="h-32 w-auto" /></div>
           </div>
           <div className="grid grid-cols-2 gap-4 lg:col-span-6">
-            <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal><Img src="/media/lulu/jumbo-box-braids.webp" alt={lang === 'fr' ? 'Grosses box braids noires, raies en losanges' : 'Large black box braids with diamond parts'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" /></div>
+            <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal><Img src="/media/lulu/salon-wall-clean.webp" alt={lang === 'fr' ? 'Le mur du salon Lulu Hair : logo et lumière dorée' : 'The Lulu Hair salon wall: logo and golden light'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" /></div>
             <div className="zoom mt-14 overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal data-reveal-delay="2"><Img src="/media/lulu/marley-twists-long.webp" alt={lang === 'fr' ? 'Longues Marley twists brun foncé' : 'Long dark brown Marley twists'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" /></div>
           </div>
         </div>

@@ -68,9 +68,9 @@ export default function MirrorHero({ slides }: { slides: HeroSlide[] }) {
           </Link>
         )}
       </div>
-      <div className="mt-7 flex justify-center gap-2.5" role="group" aria-label={lang === 'fr' ? 'Choisir une photo' : 'Choose a photo'}>
+      <div className="mt-7 flex flex-wrap justify-center gap-2 sm:gap-2.5" role="group" aria-label={lang === 'fr' ? 'Choisir une photo' : 'Choose a photo'}>
         {slides.map((s, k) => (
-          <button key={s.src} type="button" onClick={() => go(k)} aria-label={`${k + 1} / ${slides.length}: ${tr(s.alt, lang)}`} aria-current={k === i} className={`relative h-14 w-11 overflow-hidden rounded-[999px_999px_8px_8px] border-2 transition-all duration-500 ${k === i ? 'scale-110 border-gold' : 'border-transparent opacity-60 hover:opacity-100'}`}>
+          <button key={s.src} type="button" onClick={() => go(k)} aria-label={`${k + 1} / ${slides.length}: ${tr(s.alt, lang)}`} aria-current={k === i} className={`relative h-12 w-9 overflow-hidden rounded-[999px_999px_8px_8px] sm:h-14 sm:w-11 border-2 transition-all duration-500 ${k === i ? 'scale-110 border-gold' : 'border-transparent opacity-60 hover:opacity-100'}`}>
             <Img src={s.src} alt="" width={120} sizes="3rem" className="h-full w-full object-cover" />
           </button>
         ))}

@@ -1,4 +1,7 @@
-/** Lulu Hair wordmark: a small gold crown over the "Lulu Hair" script, as on her salon wall. Stands in until the original logo file arrives. */
+import { photo } from '../lib/photo';
+import site from '../content/site.json';
+
+/** Lulu Hair wordmark: a small gold crown over the "Lulu Hair" script, as on her salon wall. Used as a small ornament; the real logo is below. */
 export function Crown({ className = 'h-4 w-6', id = 'cr' }: { className?: string; id?: string }) {
   return (
     <svg viewBox="0 0 48 30" className={className} aria-hidden="true">
@@ -18,13 +21,13 @@ export function Crown({ className = 'h-4 w-6', id = 'cr' }: { className?: string
   );
 }
 
+/** Lulu Hair's own logo (crowned profile over the "Lulu Hair" script). Header: wordmark only; footer: with "Braids • Wigs • Hair Extensions". */
 export default function Logo({ light = false, small = false }: { light?: boolean; small?: boolean }) {
-  return (
-    <span className="relative inline-flex flex-col items-start leading-none">
-      <Crown className={`absolute ${small ? '-top-2.5 left-[1.55rem] h-3 w-5' : '-top-3 left-[1.9rem] h-3.5 w-6'}`} id={light ? 'crl' : 'crd'} />
-      <span className={`font-script ${small ? 'text-[2.1rem]' : 'text-[2.6rem]'} ${light ? 'text-porcelain' : 'text-royal'}`} style={{ WebkitTextStroke: light ? '0.6px #FCFAF7' : '0.7px #5B2D8E' }}>
-        Lulu Hair
-      </span>
-    </span>
-  );
+  const src = light ? '/brand/logo-light.svg' : small ? '/brand/logo-word.svg' : '/brand/logo.svg';
+  return <img src={photo(src)} alt="Lulu Hair" width={light ? 182 : 124} height={light ? 92 : 55} className={light ? 'h-[5.75rem] w-auto' : small ? 'h-[3.3rem] w-auto md:h-[3.9rem]' : 'h-16 w-auto'} />;
+}
+
+/** "Belle Confiance Toujours", her handwritten slogan from the salon wall. */
+export function Signature({ gold = false, className = 'h-28 w-auto' }: { gold?: boolean; className?: string }) {
+  return <img src={photo(gold ? '/brand/signature-gold.svg' : '/brand/signature.svg')} alt={site.signature} width={195} height={240} loading="lazy" className={className} />;
 }

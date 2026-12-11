@@ -7,7 +7,7 @@ import Heading from '../components/Heading';
 import Img from '../components/Img';
 import Braid from '../components/Braid';
 import Locations from '../components/Locations';
-import { Crown } from '../components/Logo';
+import { Crown, Signature } from '../components/Logo';
 import { useLang } from '../lib/i18n';
 import { categories, fromPrice, waHref } from '../lib/booking';
 import { money } from '../lib/i18n';
@@ -36,7 +36,7 @@ export default function Home() {
     <>
       {/* ── Hero: the words, and Lulu's work in a gold-framed mirror ── */}
       <section className="marble-bg relative overflow-hidden pt-20">
-        <div className="wrap relative grid items-center gap-12 pb-14 pt-10 lg:grid-cols-12 lg:gap-8 lg:pb-20 lg:pt-14">
+        <div className="wrap relative grid items-center gap-12 pb-14 pt-10 [&>*]:min-w-0 lg:grid-cols-12 lg:gap-8 lg:pb-20 lg:pt-14">
           <div className="lg:col-span-6">
             <p className="eyebrow rise text-gold-deep">{h.eyebrow}</p>
             <h1 className="mt-6 text-[clamp(3.1rem,8vw,6.6rem)] leading-[0.98] text-ink">
@@ -49,7 +49,7 @@ export default function Home() {
               <Link to={to('services')} className="btn-line">{h.secondary}</Link>
             </div>
             <div className="rise rise-5 mt-10 flex items-center gap-4">
-              <span className="font-script text-[2.6rem] leading-none text-royal">{site.signature}</span>
+              <Signature className="h-24 w-auto md:h-28" />
             </div>
           </div>
           <div className="rise rise-3 lg:col-span-6">
@@ -183,16 +183,25 @@ export default function Home() {
       </section>
 
       {/* ── Final call ── */}
-      <section className="on-plum plum-glow relative overflow-hidden py-24 text-center text-porcelain md:py-28">
-        <div className="wrap relative">
-          <Crown className="mx-auto h-8 w-12" id="fin" />
-          <h2 className="mx-auto mt-6 max-w-3xl text-[clamp(2.4rem,5.4vw,4.4rem)]" data-reveal>{h.finalTitle}</h2>
-          <p className="mx-auto mt-5 max-w-xl text-lg text-haze" data-reveal>{h.finalText}</p>
-          <div className="mt-10 flex flex-wrap justify-center gap-3" data-reveal>
+      <section className="on-plum plum-glow relative overflow-hidden py-24 text-center text-porcelain md:py-28 lg:text-left">
+        <div className="wrap relative grid items-center gap-14 lg:grid-cols-12">
+          <div className="lg:col-span-6">
+          <Crown className="mx-auto h-8 w-12 lg:mx-0" id="fin" />
+          <h2 className="mx-auto mt-6 max-w-3xl text-[clamp(2.4rem,5.4vw,4.4rem)] lg:mx-0" data-reveal>{h.finalTitle}</h2>
+          <p className="mx-auto mt-5 max-w-xl text-lg text-haze lg:mx-0" data-reveal>{h.finalText}</p>
+          <div className="mt-10 flex flex-wrap justify-center gap-3 lg:justify-start" data-reveal>
             <Link to={to('book')} className="btn-gold">{h.primary} <i className="ri-calendar-check-line" aria-hidden="true" /></Link>
             <a href={waHref(lang)} target="_blank" rel="noopener noreferrer" className="btn-ghost">WhatsApp <i className="ri-whatsapp-line" aria-hidden="true" /></a>
           </div>
-          <p className="mt-12 font-script text-5xl text-gold-bright md:text-6xl">{site.signature}</p>
+          <Signature gold className="mx-auto mt-12 h-32 w-auto md:h-36 lg:mx-0" />
+          </div>
+          <div className="lg:col-span-6" data-reveal>
+            <div className="arch-frame mx-auto max-w-[25rem]">
+              <div className="arch aspect-[3/4] bg-marble">
+                <Img src="/media/lulu/salon-wall-flowers.webp" alt={lang === 'fr' ? 'Le mur du salon Lulu Hair : logo, lumière dorée et fleurs blanches' : 'The Lulu Hair salon wall: logo, golden light and white flowers'} width={900} sizes="(min-width:1024px) 25rem, 85vw" className="h-full w-full object-cover" />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </>
