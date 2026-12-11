@@ -1,6 +1,47 @@
 {
   "photos": [
     {
+      "src": "/media/lulu/knotless-long-salon.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Longues tresses knotless noires, raie parfaite, au salon Lulu Hair",
+        "en": "Long black knotless braids with clean parts, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/knotless-copper-curly-ends.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Longues tresses knotless cuivrées aux pointes bouclées",
+        "en": "Long copper knotless braids with curly ends"
+      }
+    },
+    {
+      "src": "/media/lulu/knotless-medium-side.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Tresses knotless moyennes, raies nettes et baby hair soignés",
+        "en": "Medium knotless braids with neat parts and smooth edges"
+      }
+    },
+    {
+      "src": "/media/lulu/knotless-large-black.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Grandes tresses knotless noires jusqu’à la taille",
+        "en": "Large black knotless braids, waist length"
+      }
+    },
+    {
+      "src": "/media/lulu/knotless-classic.webp",
+      "cat": "knotless",
+      "alt": {
+        "fr": "Tresses knotless moyennes aux raies carrées impeccables",
+        "en": "Medium knotless braids with crisp square parts"
+      },
+      "hero": false
+    },
+    {
       "src": "/media/lulu/boho-curly-braids.webp",
       "cat": "boho",
       "alt": {

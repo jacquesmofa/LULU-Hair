@@ -6,7 +6,7 @@ Nothing below is shown to visitors as "to be added": missing details are simply 
 - **Brampton address** (and whether it is by appointment): the site shows "Brampton (ON)" and sends visitors to WhatsApp for the address. Add it in `site.json > locations[brampton]` (address, mapUrl, mapEmbed).
 - **Her own booking app** (Setmore free, under the Lulu Hair name): see `docs/BOOKING.md`. Until then every Book button opens her current Lulu calendar on Mamba Salon's Setmore page, style by style.
 - **Wig, sew-in and event prices**: her booking page lists braids and twists only. "Wig install", "Wig revamp", "Sew-ins & hair extensions" and "Event & bridal styling" show "By quote" and lead to WhatsApp. Send names, times and prices to put them online.
-- **Logo file** (PNG or SVG): a gold crown + script wordmark stands in.
+- **Logo file** (PNG or SVG): her real logo (purple script "Lulu Hair", crowned profile, "Braids • Wigs • Hair Extensions") appears on her salon wall in the knotless photos (Dec 10). Ask her for the original file; until then the gold crown + script wordmark stands in.
 - **Instagram / TikTok / Facebook** links (hidden until given). Her WhatsApp shows the handle @luluhairmontreal; confirm on which network.
 - **Postal code**: her WhatsApp says H4A 1W4, Mamba's Setmore page says H4A 1W5, so the site shows the street address without a postal code.
 - **Opening days**: WhatsApp says 8 a.m. to 8 p.m.; the site shows "8 h à 20 h" without days.
@@ -23,3 +23,4 @@ All 22 styles, times, prices and option prices in `src/content/services.json` co
 
 ## Stand-in photos (Pexels, licence-free)
 Large knotless 7190007 · medium knotless 18006319 · small knotless 35272483 · Fulani 33603048 · feed-ins 32426283 · wash & cornrows 33664383 · natural twists 30091514 · mini twists 34191088 · miracle knots 40319895 · faux locs 12530818 · men 41091531 · kids 14670843 · wigs 6923437, 6923450 · sew-in 36441633 · event 34384310.
+- **Her own photos (Dec 10)**: 5 knotless photos from Lulu are in `public/media/lulu/knotless-*.webp` (hero, home intro, new "Notre signature" knotless section, Styles & prix knotless cards, gallery). Small knotless still uses her long-salon photo; Pexels stock remains on the other styles until she sends more.

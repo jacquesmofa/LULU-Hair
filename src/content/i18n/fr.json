@@ -91,7 +91,12 @@
     "locEyebrow": "Où nous trouver",
     "locTitle": "Deux villes, la même signature.",
     "finalTitle": "Prête pour votre prochaine coiffure ?",
-    "finalText": "Choisissez votre style et réservez votre place en ligne, ou écrivez à Lulu sur WhatsApp pour toute question."
+    "finalText": "Choisissez votre style et réservez votre place en ligne, ou écrivez à Lulu sur WhatsApp pour toute question.",
+    "knotEyebrow": "Notre signature",
+    "knotTitle": "Les tresses knotless, version parfaite.",
+    "knotText": "Légères sur le cuir chevelu, naturelles dès le premier jour, avec des raies nettes et des contours soignés. Grandes, moyennes ou petites : chaque pose est tressée avec patience dans notre salon.",
+    "knotCta": "Voir les prix knotless",
+    "knotFrom": "dès"
   },
   "services": {
     "eyebrow": "Styles & prix",

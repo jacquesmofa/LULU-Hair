@@ -91,7 +91,12 @@
     "locEyebrow": "Where to find us",
     "locTitle": "Two cities, one signature.",
     "finalTitle": "Ready for your next style?",
-    "finalText": "Choose your style and book your spot online, or message Lulu on WhatsApp with any question."
+    "finalText": "Choose your style and book your spot online, or message Lulu on WhatsApp with any question.",
+    "knotEyebrow": "Our signature",
+    "knotTitle": "Knotless braids, perfected.",
+    "knotText": "Light on the scalp, natural from the very first day, with clean parts and smooth edges. Large, medium or small: every set is braided with patience in our salon.",
+    "knotCta": "See knotless prices",
+    "knotFrom": "from"
   },
   "services": {
     "eyebrow": "Styles & prices",

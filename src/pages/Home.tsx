@@ -9,9 +9,14 @@ import Braid from '../components/Braid';
 import Locations from '../components/Locations';
 import { Crown } from '../components/Logo';
 import { useLang } from '../lib/i18n';
-import { waHref } from '../lib/booking';
+import { categories, fromPrice, waHref } from '../lib/booking';
+import { money } from '../lib/i18n';
 
 const HERO_STYLE: Record<string, string> = {
+  'knotless-long-salon': 'medium-knotless',
+  'knotless-copper-curly-ends': 'medium-knotless',
+  'knotless-medium-side': 'medium-knotless',
+  'knotless-large-black': 'large-knotless',
   'boho-curly-braids': 'medium-boho',
   'stitch-design-cornrows': 'stitch-braids',
   'french-curl-braids': 'french-curl',
@@ -23,7 +28,10 @@ const HERO_STYLE: Record<string, string> = {
 export default function Home() {
   const { t, lang, to } = useLang();
   const h = t.home;
-  const slides: HeroSlide[] = gallery.photos.map((p) => ({ src: p.src, alt: p.alt, style: HERO_STYLE[p.src.split('/').pop()!.replace('.webp', '')] }));
+  const photo = (name: string) => gallery.photos.find((p) => p.src.endsWith(`/${name}.webp`))!;
+  const knotless = categories.find((c) => c.id === 'knotless')!;
+  const knotFrom = fromPrice(knotless);
+  const slides: HeroSlide[] = gallery.photos.filter((p) => !('hero' in p && p.hero === false)).map((p) => ({ src: p.src, alt: p.alt, style: HERO_STYLE[p.src.split('/').pop()!.replace('.webp', '')] }));
   return (
     <>
       {/* ── Hero: the words, and Lulu's work in a gold-framed mirror ── */}
@@ -72,10 +80,10 @@ export default function Home() {
           <div className="relative lg:col-span-6">
             <div className="grid grid-cols-2 gap-4">
               <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal>
-                <Img src="/media/lulu/stitch-design-cornrows.webp" alt={gallery.photos[1].alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
+                <Img src="/media/lulu/knotless-long-salon.webp" alt={photo('knotless-long-salon').alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
               </div>
               <div className="zoom mt-16 overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal data-reveal-delay="2">
-                <Img src="/media/lulu/kinky-twists-updo.webp" alt={gallery.photos[3].alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
+                <Img src="/media/lulu/knotless-copper-curly-ends.webp" alt={photo('knotless-copper-curly-ends').alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
               </div>
             </div>
             <div className="absolute -bottom-6 left-1/2 flex h-28 w-28 -translate-x-1/2 flex-col items-center justify-center rounded-full bg-plum text-center shadow-[0_20px_50px_-20px_rgba(35,19,47,.9)]" data-reveal data-reveal-delay="3">
@@ -87,6 +95,31 @@ export default function Home() {
             <Heading eyebrow={h.introEyebrow} heading={h.introTitle} />
             {h.introText.map((p, k) => <p key={k} className="mt-6 text-lg leading-relaxed text-mauve" data-reveal data-reveal-delay={String(k + 1)}>{p}</p>)}
             <Link to={to('about')} className="link-royal mt-8 inline-flex items-center gap-2" data-reveal>{h.introLink} <i className="ri-arrow-right-line" aria-hidden="true" /></Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Knotless: her signature, in her own salon photos ── */}
+      <section className="on-plum plum-glow relative overflow-hidden py-24 text-porcelain md:py-32" aria-labelledby="knot-h">
+        <div className="wrap grid items-center gap-14 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <p className="eyebrow text-gold-bright" data-reveal>{h.knotEyebrow}</p>
+            <h2 id="knot-h" className="mt-5 text-[clamp(2.4rem,5vw,4.2rem)] leading-[1.02] text-porcelain" data-reveal data-reveal-delay="1">{h.knotTitle}</h2>
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-haze" data-reveal data-reveal-delay="2">{h.knotText}</p>
+            {knotFrom && <p className="mt-8 font-display text-2xl text-gold-bright" data-reveal data-reveal-delay="3">{h.knotFrom} <span className="text-5xl">{money(knotFrom, lang)}</span></p>}
+            <div className="mt-8 flex flex-wrap gap-3" data-reveal data-reveal-delay="3">
+              <Link to={`${to('services')}#knotless`} className="btn-gold">{h.knotCta} <i className="ri-arrow-right-line" aria-hidden="true" /></Link>
+              <Link to={to('book')} className="btn-ghost">{h.primary} <i className="ri-calendar-check-line" aria-hidden="true" /></Link>
+            </div>
+          </div>
+          <div className="lg:col-span-7">
+            <div className="grid grid-cols-3 gap-3 md:gap-4">
+              {(['knotless-large-black', 'knotless-medium-side', 'knotless-classic'] as const).map((n, k) => (
+                <div key={n} className={`zoom self-start overflow-hidden rounded-[999px_999px_20px_20px] ring-1 ring-gold/40 ${k === 1 ? 'mt-10 md:mt-16' : ''}`} data-reveal data-reveal-delay={String(k + 1)}>
+                  <Img src={`/media/lulu/${n}.webp`} alt={photo(n).alt[lang]} width={560} sizes="(min-width:1024px) 18vw, 31vw" className="aspect-[3/5] w-full object-cover" />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
