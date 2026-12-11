@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import site from '../content/site.json';
 import gallery from '../content/gallery.json';
@@ -9,29 +10,37 @@ import Braid from '../components/Braid';
 import Locations from '../components/Locations';
 import { Crown, Signature } from '../components/Logo';
 import { useLang } from '../lib/i18n';
-import { categories, fromPrice, waHref } from '../lib/booking';
+import { categories, fromPrice, priceLabel, waHref } from '../lib/booking';
 import { money } from '../lib/i18n';
 
-const HERO_STYLE: Record<string, string> = {
-  'knotless-long-salon': 'medium-knotless',
-  'knotless-copper-curly-ends': 'medium-knotless',
-  'knotless-medium-side': 'medium-knotless',
-  'knotless-large-black': 'large-knotless',
-  'boho-curly-braids': 'medium-boho',
-  'stitch-design-cornrows': 'stitch-braids',
-  'french-curl-braids': 'french-curl',
-  'kinky-twists-updo': 'kinky-twists',
-  'jumbo-box-braids': 'jumbo-braids',
-  'marley-twists-long': 'marley-twists',
-};
+/** The main banner: Lulu's own photos, each linked to the style (and price) it shows. */
+const HERO: [string, string][] = [
+  ['knotless-long-salon', 'small-knotless'],
+  ['fulani-style', 'fulani-style'],
+  ['boho-medium', 'medium-boho'],
+  ['knotless-copper-curly-ends', 'large-knotless'],
+  ['fulani-beads', 'fulani-beads'],
+  ['boho-small-medium', 'small-medium-boho'],
+  ['fulani-bohemian', 'fulani-bohemian'],
+  ['knotless-medium-side', 'small-medium-knotless'],
+  ['fulani-lemonade', 'fulani-lemonade'],
+];
+
+/** The signature collections: three families, each with three of her photos. */
+const SIGNATURE: { cat: string; photos: string[] }[] = [
+  { cat: 'knotless', photos: ['knotless-large-black', 'knotless-medium-side', 'knotless-copper-curly-ends'] },
+  { cat: 'fulani', photos: ['fulani-lemonade-boho', 'fulani-style', 'fulani-stitch'] },
+  { cat: 'boho', photos: ['boho-jumbo', 'boho-medium', 'boho-small'] },
+];
 
 export default function Home() {
   const { t, lang, to } = useLang();
   const h = t.home;
   const photo = (name: string) => gallery.photos.find((p) => p.src.endsWith(`/${name}.webp`))!;
-  const knotless = categories.find((c) => c.id === 'knotless')!;
-  const knotFrom = fromPrice(knotless);
-  const slides: HeroSlide[] = gallery.photos.filter((p) => !('hero' in p && p.hero === false)).map((p) => ({ src: p.src, alt: p.alt, style: HERO_STYLE[p.src.split('/').pop()!.replace('.webp', '')] }));
+  const [sig, setSig] = useState(0);
+  const sigCat = categories.find((c) => c.id === SIGNATURE[sig].cat)!;
+  const sigFrom = fromPrice(sigCat);
+  const slides: HeroSlide[] = HERO.map(([n, style]) => ({ src: photo(n).src, alt: photo(n).alt, style }));
   return (
     <>
       {/* ── Hero: the words, and Lulu's work in a gold-framed mirror ── */}
@@ -80,7 +89,7 @@ export default function Home() {
           <div className="relative lg:col-span-6">
             <div className="grid grid-cols-2 gap-4">
               <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal>
-                <Img src="/media/lulu/knotless-long-salon.webp" alt={photo('knotless-long-salon').alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
+                <Img src="/media/lulu/lulu-portrait.webp" alt={lang === 'fr' ? 'Lucrece (Lulu) en train de finir de longues tresses cuivrées' : 'Lucrece (Lulu) finishing long copper braids'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover object-top" />
               </div>
               <div className="zoom mt-16 overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal data-reveal-delay="2">
                 <Img src="/media/lulu/knotless-copper-curly-ends.webp" alt={photo('knotless-copper-curly-ends').alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
@@ -99,26 +108,49 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── Knotless: her signature, in her own salon photos ── */}
-      <section className="on-plum plum-glow relative overflow-hidden py-24 text-porcelain md:py-32" aria-labelledby="knot-h">
-        <div className="wrap grid items-center gap-14 lg:grid-cols-12">
+      {/* ── Her signatures: knotless, Fulani, boho, in her own salon photos ── */}
+      <section className="on-plum plum-glow relative overflow-hidden py-24 text-porcelain md:py-32" aria-labelledby="sig-h">
+        <div className="wrap grid items-center gap-14 [&>*]:min-w-0 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="eyebrow text-gold-bright" data-reveal>{h.knotEyebrow}</p>
-            <h2 id="knot-h" className="mt-5 text-[clamp(2.4rem,5vw,4.2rem)] leading-[1.02] text-porcelain" data-reveal data-reveal-delay="1">{h.knotTitle}</h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-haze" data-reveal data-reveal-delay="2">{h.knotText}</p>
-            {knotFrom && <p className="mt-8 font-display text-2xl text-gold-bright" data-reveal data-reveal-delay="3">{h.knotFrom} <span className="text-5xl">{money(knotFrom, lang)}</span></p>}
-            <div className="mt-8 flex flex-wrap gap-3" data-reveal data-reveal-delay="3">
-              <Link to={`${to('services')}#knotless`} className="btn-gold">{h.knotCta} <i className="ri-arrow-right-line" aria-hidden="true" /></Link>
+            <h2 id="sig-h" className="mt-5 text-[clamp(2.4rem,5vw,4.2rem)] leading-[1.02] text-porcelain" data-reveal data-reveal-delay="1">{h.sigTitle}</h2>
+            <div className="mt-8 flex flex-wrap gap-2" role="tablist" aria-label={h.sigTitle} data-reveal data-reveal-delay="2">
+              {SIGNATURE.map((g, k) => {
+                const c = categories.find((x) => x.id === g.cat)!;
+                return (
+                  <button key={g.cat} type="button" role="tab" aria-selected={sig === k} aria-controls="sig-panel" onClick={() => setSig(k)} className={`rounded-full border px-5 py-2.5 text-sm font-bold transition-all duration-300 ${sig === k ? 'border-gold bg-gold text-plum shadow-[0_10px_30px_-10px_rgba(207,166,94,.8)]' : 'border-plum-line text-porcelain hover:border-gold/70'}`}>
+                    {c.name[lang].split(' & ')[0]}
+                  </button>
+                );
+              })}
+            </div>
+            <div key={sigCat.id} className="sig-in">
+              <p className="mt-7 max-w-md text-lg leading-relaxed text-haze">{sigCat.tagline[lang]}</p>
+              <p className="mt-6 font-display text-2xl text-gold-bright">{sigCat.services.length} {t.common.styles} · {h.knotFrom} <span className="text-5xl">{sigFrom ? money(sigFrom, lang) : ''}</span></p>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Link to={`${to('services')}#${sigCat.id}`} className="btn-gold">{h.sigCta} <i className="ri-arrow-right-line" aria-hidden="true" /></Link>
               <Link to={to('book')} className="btn-ghost">{h.primary} <i className="ri-calendar-check-line" aria-hidden="true" /></Link>
             </div>
           </div>
-          <div className="lg:col-span-7">
-            <div className="grid grid-cols-3 gap-3 md:gap-4">
-              {(['knotless-large-black', 'knotless-medium-side', 'knotless-classic'] as const).map((n, k) => (
-                <div key={n} className={`zoom self-start overflow-hidden rounded-[999px_999px_20px_20px] ring-1 ring-gold/40 ${k === 1 ? 'mt-10 md:mt-16' : ''}`} data-reveal data-reveal-delay={String(k + 1)}>
-                  <Img src={`/media/lulu/${n}.webp`} alt={photo(n).alt[lang]} width={560} sizes="(min-width:1024px) 18vw, 31vw" className="aspect-[3/5] w-full object-cover" />
-                </div>
-              ))}
+          <div className="lg:col-span-7" id="sig-panel" role="tabpanel" aria-live="polite">
+            <div key={sigCat.id} className="grid grid-cols-3 gap-3 md:gap-4">
+              {SIGNATURE[sig].photos.map((n, k) => {
+                const svc = sigCat.services.find((x) => x.image?.endsWith(`/${n}.webp`));
+                return (
+                  <figure key={n} className={`sig-card self-start ${k === 1 ? 'mt-10 md:mt-16' : ''}`} style={{ animationDelay: `${k * 110}ms` }}>
+                    <div className="zoom overflow-hidden rounded-[999px_999px_20px_20px] ring-1 ring-gold/40">
+                      <Img src={`/media/lulu/${n}.webp`} alt={photo(n).alt[lang]} width={560} sizes="(min-width:1024px) 18vw, 31vw" className="aspect-[3/5] w-full object-cover" />
+                    </div>
+                    {svc && (
+                      <figcaption className="mt-3 text-center">
+                        <span className="block font-display text-sm leading-tight text-porcelain md:text-lg">{svc.name[lang]}</span>
+                        <span className="mt-0.5 block text-xs font-bold text-gold-bright md:text-sm">{priceLabel(svc, lang)}</span>
+                      </figcaption>
+                    )}
+                  </figure>
+                );
+              })}
             </div>
           </div>
         </div>

@@ -38,8 +38,127 @@
       "alt": {
         "fr": "Tresses knotless moyennes aux raies carrées impeccables",
         "en": "Medium knotless braids with crisp square parts"
-      },
-      "hero": false
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-style.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Longues tresses Fulani noires aux pointes bouclées",
+        "en": "Long black Fulani braids with curled ends"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-lemonade.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Tresses Fulani lemonade noires et baby hair sculptés",
+        "en": "Black Fulani lemonade braids with sculpted edges"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-bohemian.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Tresses Fulani bohème, nattes en motifs",
+        "en": "Fulani bohemian braids with patterned cornrows"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-beads.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Tresses Fulani noires ornées de perles",
+        "en": "Black Fulani braids finished with beads"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-stitch.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Tresses Fulani stitch brun et blond aux pointes bouclées",
+        "en": "Brown and blonde Fulani stitch braids with curly ends"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-lemonade-boho.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Nattes lemonade en motifs et boucles boho",
+        "en": "Lemonade cornrow pattern with boho curls"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-lemonade-twist.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Fulani lemonade twists blondes, longueur mi-dos",
+        "en": "Blonde lemonade Fulani twists, mid-back length"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-twist.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Fulani avec longues twists noires",
+        "en": "Fulani cornrows with long black twists"
+      }
+    },
+    {
+      "src": "/media/lulu/fulani-neck.webp",
+      "cat": "fulani",
+      "alt": {
+        "fr": "Carré de tresses Fulani aux nattes dessinées",
+        "en": "Fulani braids bob with designed cornrows"
+      }
+    },
+    {
+      "src": "/media/lulu/boho-medium.webp",
+      "cat": "boho",
+      "alt": {
+        "fr": "Boho braids moyennes, boucles aux reflets caramel",
+        "en": "Medium boho braids with caramel-highlight curls"
+      }
+    },
+    {
+      "src": "/media/lulu/boho-small-medium.webp",
+      "cat": "boho",
+      "alt": {
+        "fr": "Boho braids bordeaux petites-moyennes",
+        "en": "Burgundy small-medium boho braids"
+      }
+    },
+    {
+      "src": "/media/lulu/boho-jumbo.webp",
+      "cat": "boho",
+      "alt": {
+        "fr": "Boho jumbo noires aux longues boucles",
+        "en": "Jumbo black boho braids with long curls"
+      }
+    },
+    {
+      "src": "/media/lulu/boho-large.webp",
+      "cat": "boho",
+      "alt": {
+        "fr": "Grandes boho braids noires aux mèches ondulées",
+        "en": "Large black boho braids with wavy strands"
+      }
+    },
+    {
+      "src": "/media/lulu/boho-small.webp",
+      "cat": "boho",
+      "alt": {
+        "fr": "Petites boho braids noires, très longues",
+        "en": "Very long small black boho braids"
+      }
+    },
+    {
+      "src": "/media/lulu/men-cornrows.webp",
+      "cat": "men-kids",
+      "alt": {
+        "fr": "Nattes collées homme, raies nettes",
+        "en": "Men's cornrows with clean parts"
+      }
     },
     {
       "src": "/media/lulu/boho-curly-braids.webp",

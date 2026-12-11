@@ -1,9 +1,9 @@
 import site from '../content/site.json';
 import services from '../content/services.json';
-import type { Lang } from './i18n';
+import { duration, money, type Lang } from './i18n';
 
 export type Service = {
-  id: string; setmore: string; name: { fr: string; en: string }; minutes: number | null; price: number | null;
+  id: string; setmore: string; name: { fr: string; en: string }; minutes: number | null; minutesTo?: number; price: number | null; priceTo?: number;
   desc: { fr: string; en: string }; extras?: { fr: string[]; en: string[] }; image?: string; alt?: { fr: string; en: string };
 };
 export type Category = {
@@ -29,3 +29,10 @@ const digits = (site.contact.whatsapp || site.contact.phone || '').replace(/\D/g
 /** WhatsApp chat with Lulu, with an optional ready-made message. */
 export const waHref = (lang: Lang, text?: string) =>
   `https://wa.me/${digits}${text ? `?text=${encodeURIComponent(text)}` : lang === 'fr' ? `?text=${encodeURIComponent('Bonjour Lulu !')}` : `?text=${encodeURIComponent('Hi Lulu!')}`}`;
+
+/** "250 – 270 $" or "150 $" (null when the style is by quote). */
+export const priceLabel = (s: Pick<Service, 'price' | 'priceTo'>, lang: Lang) =>
+  s.price ? (s.priceTo ? (lang === 'fr' ? `${s.price} – ${s.priceTo} $` : `$${s.price} – ${s.priceTo}`) : money(s.price, lang)) : null;
+/** "5 h 30 – 6 h 30" or "2 h". */
+export const timeLabel = (s: Pick<Service, 'minutes' | 'minutesTo'>, lang: Lang) =>
+  s.minutes ? (s.minutesTo ? `${duration(s.minutes, lang)} – ${duration(s.minutesTo, lang)}` : duration(s.minutes, lang)) : null;

@@ -41,7 +41,7 @@
     "priceNote": "Prices in Canadian dollars, as shown at booking. The final price depends on the size, length and options you choose."
   },
   "home": {
-    "eyebrow": "Afro braiding salon · Montréal & Brampton",
+    "eyebrow": "Afro braids · Montréal, Brampton & at home",
     "title1": "The art of braiding,",
     "title2": "signed Lulu.",
     "text": "Knotless, boho braids, twists, stitch braids, wigs: Afro styles done with patience and precision. You leave beautiful and confident. Always.",
@@ -92,11 +92,10 @@
     "locTitle": "Two cities, one signature.",
     "finalTitle": "Ready for your next style?",
     "finalText": "Choose your style and book your spot online, or message Lulu on WhatsApp with any question.",
-    "knotEyebrow": "Our signature",
-    "knotTitle": "Knotless braids, perfected.",
-    "knotText": "Light on the scalp, natural from the very first day, with clean parts and smooth edges. Large, medium or small: every set is braided with patience in our salon.",
-    "knotCta": "See knotless prices",
-    "knotFrom": "from"
+    "knotEyebrow": "Our signatures",
+    "knotFrom": "from",
+    "sigTitle": "Our signatures, in our salon.",
+    "sigCta": "See all prices"
   },
   "services": {
     "eyebrow": "Styles & prices",
@@ -116,7 +115,7 @@
     "chooseStyle": "Which style?",
     "summary": "Your choice",
     "change": "Change",
-    "location": "Salon",
+    "location": "Where?",
     "pickTime": "Choose date and time",
     "openNew": "Open the calendar in a new tab",
     "calendarTitle": "Lulu's online calendar",
@@ -127,7 +126,12 @@
     "quoteText": "Send Lulu a photo of your inspiration and your availability: she'll reply with a price and a time.",
     "help": "A question before you book?",
     "helpText": "Message Lulu on WhatsApp or give her a call: she'll advise you on style, size and length.",
-    "bramptonNote": "For Brampton, message Lulu on WhatsApp for the address and availability."
+    "bramptonNote": "For Brampton, message Lulu on WhatsApp for the address and availability.",
+    "homeTitle": "At home",
+    "homeSub": "Lulu comes to you",
+    "homeNote": "Lulu comes to your home to do your hair. Send her your style, your city and when you are free on WhatsApp: she confirms the appointment with you.",
+    "homeCta": "Book at home",
+    "homeWa": "I would like Lulu to come to my home. My city: … When I'm free: …"
   },
   "gallery": {
     "eyebrow": "Gallery",

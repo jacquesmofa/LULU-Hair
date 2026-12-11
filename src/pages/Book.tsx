@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import site from '../content/site.json';
 import PageHero from '../components/PageHero';
 import Img from '../components/Img';
-import { bookingUrl, categories, findService, fromPrice, waHref, type Category, type Service } from '../lib/booking';
+import { bookingUrl, categories, findService, fromPrice, priceLabel, timeLabel, waHref, type Category, type Service } from '../lib/booking';
 import { duration, money, tr, useLang } from '../lib/i18n';
 import { contact, telHref } from '../lib/contact';
 
@@ -32,8 +32,10 @@ export default function Book() {
   const pickSvc = (s: Service) => { setSvc(s); setCalendar(false); setParams({ style: s.id }, { replace: true }); scrollToSteps(); };
   const reset = (to: 1 | 2) => { setCalendar(false); setSvc(undefined); if (to === 1) setCat(undefined); setParams({}, { replace: true }); scrollToSteps(); };
 
-  const location = site.locations.find((l) => l.id === loc)!;
-  const waMsg = svc ? `${t.book.waText} ${tr(svc.name, lang)}${svc.price ? ` (${money(svc.price, lang)})` : ''}. ${t.book.waLocation} : ${location.city}.` : '';
+  const atHome = loc === 'home';
+  const location = site.locations.find((l) => l.id === loc) ?? site.locations[0];
+  const place = atHome ? t.book.homeTitle : location.city;
+  const waMsg = svc ? `${t.book.waText} ${tr(svc.name, lang)}${svc.price ? ` (${priceLabel(svc, lang)})` : ''}. ${t.book.waLocation} : ${place}.${atHome ? ` ${t.book.homeWa}` : ''}` : '';
   const steps = [t.book.step1, t.book.step2, t.book.step3];
 
   return (
@@ -109,8 +111,8 @@ export default function Book() {
                         <span className="block font-display text-[1.35rem] leading-tight text-ink">{tr(s.name, lang)}</span>
                         <span className="mt-1 line-clamp-2 block text-sm text-mauve">{tr(s.desc, lang)}</span>
                         <span className="mt-2 flex items-center gap-4 text-sm font-semibold">
-                          {s.minutes ? <span className="text-mauve"><i className="ri-time-line mr-1 text-gold-deep" aria-hidden="true" />{duration(s.minutes, lang)}</span> : null}
-                          <span className="text-royal">{s.price ? money(s.price, lang) : t.common.quote}</span>
+                          {s.minutes ? <span className="text-mauve"><i className="ri-time-line mr-1 text-gold-deep" aria-hidden="true" />{timeLabel(s, lang)}</span> : null}
+                          <span className="text-royal">{priceLabel(s, lang) ?? t.common.quote}</span>
                         </span>
                       </span>
                       <i className="ri-arrow-right-s-line text-2xl text-royal transition-transform group-hover:translate-x-1" aria-hidden="true" />
@@ -135,8 +137,8 @@ export default function Book() {
                     <h2 className="text-3xl md:text-4xl">{tr(svc.name, lang)}</h2>
                     <p className="mt-1 text-haze">{tr(cat.name, lang)}</p>
                     <dl className="mt-6 grid grid-cols-2 gap-4">
-                      <div className="rounded-2xl bg-plum-2 p-4"><dt className="text-xs font-bold uppercase tracking-[0.2em] text-gold">{t.common.duration}</dt><dd className="mt-1 font-display text-2xl">{svc.minutes ? duration(svc.minutes, lang) : '·'}</dd></div>
-                      <div className="rounded-2xl bg-plum-2 p-4"><dt className="text-xs font-bold uppercase tracking-[0.2em] text-gold">{t.common.price}</dt><dd className="mt-1 font-display text-2xl text-gold-bright">{svc.price ? money(svc.price, lang) : t.common.quote}</dd></div>
+                      <div className="rounded-2xl bg-plum-2 p-4"><dt className="text-xs font-bold uppercase tracking-[0.2em] text-gold">{t.common.duration}</dt><dd className="mt-1 font-display text-2xl">{timeLabel(svc, lang) ?? '·'}</dd></div>
+                      <div className="rounded-2xl bg-plum-2 p-4"><dt className="text-xs font-bold uppercase tracking-[0.2em] text-gold">{t.common.price}</dt><dd className="mt-1 font-display text-2xl text-gold-bright">{priceLabel(svc, lang) ?? t.common.quote}</dd></div>
                     </dl>
                     <p className="mt-5 text-sm leading-relaxed text-haze">{tr(svc.desc, lang)}</p>
                     {svc.extras && (
@@ -154,7 +156,7 @@ export default function Book() {
               <div className="lg:col-span-7">
                 <fieldset>
                   <legend className="text-xs font-bold uppercase tracking-[0.24em] text-gold-deep">{t.book.location}</legend>
-                  <div className="mt-3 grid grid-cols-2 gap-3">
+                  <div className="mt-3 grid gap-3 sm:grid-cols-3">
                     {site.locations.map((l) => (
                       <label key={l.id} className={`cursor-pointer rounded-2xl border-2 p-4 transition-colors ${loc === l.id ? 'border-royal bg-lilac' : 'border-marble-line bg-white hover:border-royal/40'}`}>
                         <input type="radio" name="loc" value={l.id} checked={loc === l.id} onChange={() => { setLoc(l.id); setCalendar(false); }} className="sr-only" />
@@ -162,6 +164,11 @@ export default function Book() {
                         <span className="mt-1 block text-sm text-mauve">{l.address ? `${l.address}` : l.region}</span>
                       </label>
                     ))}
+                    <label className={`cursor-pointer rounded-2xl border-2 p-4 transition-colors ${atHome ? 'border-royal bg-lilac' : 'border-marble-line bg-white hover:border-royal/40'}`}>
+                      <input type="radio" name="loc" value="home" checked={atHome} onChange={() => { setLoc('home'); setCalendar(false); }} className="sr-only" />
+                      <span className="flex items-center gap-2 font-display text-2xl text-ink"><i className="ri-home-heart-line text-xl text-royal" aria-hidden="true" />{t.book.homeTitle}</span>
+                      <span className="mt-1 block text-sm text-mauve">{t.book.homeSub}</span>
+                    </label>
                   </div>
                 </fieldset>
 
@@ -170,6 +177,12 @@ export default function Book() {
                     <h3 className="text-2xl text-ink">{t.book.quoteTitle}</h3>
                     <p className="mt-2 text-mauve">{t.book.quoteText}</p>
                     <a href={waHref(lang, waMsg)} target="_blank" rel="noopener noreferrer" className="btn-royal mt-6">{t.common.askQuote} <i className="ri-whatsapp-line" aria-hidden="true" /></a>
+                  </div>
+                ) : atHome ? (
+                  <div className="mt-8 rounded-[1.75rem] border border-gold/50 bg-white p-7">
+                    <h3 className="text-2xl text-ink"><i className="ri-home-heart-line mr-2 text-royal" aria-hidden="true" />{t.book.homeTitle}</h3>
+                    <p className="mt-2 text-mauve">{t.book.homeNote}</p>
+                    <a href={waHref(lang, waMsg)} target="_blank" rel="noopener noreferrer" className="btn-royal mt-6">{t.book.homeCta} <i className="ri-whatsapp-line" aria-hidden="true" /></a>
                   </div>
                 ) : location.address ? (
                   <div className="mt-8">

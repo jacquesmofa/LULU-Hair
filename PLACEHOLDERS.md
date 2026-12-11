@@ -24,3 +24,11 @@ All 22 styles, times, prices and option prices in `src/content/services.json` co
 ## Stand-in photos (Pexels, licence-free)
 Large knotless 7190007 · medium knotless 18006319 · small knotless 35272483 · Fulani 33603048 · feed-ins 32426283 · wash & cornrows 33664383 · natural twists 30091514 · mini twists 34191088 · miracle knots 40319895 · faux locs 12530818 · men 41091531 · kids 14670843 · wigs 6923437, 6923450 · sew-in 36441633 · event 34384310.
 - **Her own photos (Dec 10)**: 5 knotless photos from Lulu are in `public/media/lulu/knotless-*.webp` (hero, home intro, new "Notre signature" knotless section, Styles & prix knotless cards, gallery). Small knotless still uses her long-salon photo; Pexels stock remains on the other styles until she sends more.
+
+## Dec 11 update (from Lulu's WhatsApp list and photos)
+- **Prices**: knotless, Fulani (9 styles), boho (5), natural twists and men's cornrows now use the prices and times Lulu sent on WhatsApp (Dec 10). They replace the Mamba Setmore prices; if her Setmore page still shows old prices, she should update it there too.
+- **New styles without their own Setmore entry** (small-medium knotless, 8 Fulani styles, small-medium boho): "Pick a time" opens her general Setmore calendar. Add each style in Setmore and put its id in `services.json > setmore`.
+- **Fulani options**: her message is cut after "curl …"; only "middle back − $25" and "waist or butt length optional" are shown. Ask for the rest.
+- **Knotless "Include extension (+$30)"** is shown as "Extensions included: + $30". Confirm the meaning.
+- **At-home service**: added as a third booking choice (WhatsApp request). Confirm the area she travels to and any travel fee before showing them.
+- **Her portrait** (home intro, About) comes from her WhatsApp photo; a sharper original would be better.

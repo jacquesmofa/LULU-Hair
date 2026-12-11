@@ -41,7 +41,7 @@
     "priceNote": "Prix en dollars canadiens, tels qu'affichés à la réservation. Le prix final dépend de la taille, de la longueur et des options choisies."
   },
   "home": {
-    "eyebrow": "Salon de tresses afro · Montréal & Brampton",
+    "eyebrow": "Tresses afro · Montréal, Brampton & à domicile",
     "title1": "L'art de la tresse,",
     "title2": "signé Lulu.",
     "text": "Knotless, boho braids, twists, stitch braids, perruques : des coiffures afro réalisées avec patience et précision. Vous repartez belle, confiante. Toujours.",
@@ -92,11 +92,10 @@
     "locTitle": "Deux villes, la même signature.",
     "finalTitle": "Prête pour votre prochaine coiffure ?",
     "finalText": "Choisissez votre style et réservez votre place en ligne, ou écrivez à Lulu sur WhatsApp pour toute question.",
-    "knotEyebrow": "Notre signature",
-    "knotTitle": "Les tresses knotless, version parfaite.",
-    "knotText": "Légères sur le cuir chevelu, naturelles dès le premier jour, avec des raies nettes et des contours soignés. Grandes, moyennes ou petites : chaque pose est tressée avec patience dans notre salon.",
-    "knotCta": "Voir les prix knotless",
-    "knotFrom": "dès"
+    "knotEyebrow": "Nos signatures",
+    "knotFrom": "dès",
+    "sigTitle": "Nos signatures, dans notre salon.",
+    "sigCta": "Voir tous les prix"
   },
   "services": {
     "eyebrow": "Styles & prix",
@@ -116,7 +115,7 @@
     "chooseStyle": "Quel style ?",
     "summary": "Votre choix",
     "change": "Modifier",
-    "location": "Salon",
+    "location": "Où ?",
     "pickTime": "Choisir la date et l'heure",
     "openNew": "Ouvrir l'agenda dans un nouvel onglet",
     "calendarTitle": "Agenda en ligne de Lulu",
@@ -127,7 +126,12 @@
     "quoteText": "Envoyez à Lulu une photo de votre inspiration et vos disponibilités : elle vous répond avec un prix et un créneau.",
     "help": "Une question avant de réserver ?",
     "helpText": "Écrivez à Lulu sur WhatsApp ou appelez-la : elle vous conseille sur le style, la taille et la longueur.",
-    "bramptonNote": "Pour Brampton, contactez Lulu sur WhatsApp pour l'adresse et les disponibilités."
+    "bramptonNote": "Pour Brampton, contactez Lulu sur WhatsApp pour l'adresse et les disponibilités.",
+    "homeTitle": "À domicile",
+    "homeSub": "Lulu vient chez vous",
+    "homeNote": "Lulu se déplace chez vous pour vous coiffer. Envoyez-lui le style choisi, votre ville et vos disponibilités sur WhatsApp : elle confirme le rendez-vous avec vous.",
+    "homeCta": "Réserver à domicile",
+    "homeWa": "Je souhaite être coiffée à domicile. Ma ville : … Mes disponibilités : …"
   },
   "gallery": {
     "eyebrow": "Galerie",

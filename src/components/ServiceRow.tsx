@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { duration, money, tr, useLang } from '../lib/i18n';
-import { waHref, type Service } from '../lib/booking';
+import { tr, useLang } from '../lib/i18n';
+import { priceLabel, timeLabel, waHref, type Service } from '../lib/booking';
 import Img from './Img';
 
 /** One style on the menu: name, time, price; opens to show the description and its options. */
@@ -22,12 +22,12 @@ export default function ServiceRow({ s, quote, fallbackImage }: { s: Service; qu
           <span className="min-w-0 flex-1">
             <span className="block font-display text-[1.3rem] leading-tight text-ink md:text-2xl">{tr(s.name, lang)}</span>
             <span className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm font-medium text-mauve">
-              {s.minutes ? <span><i className="ri-time-line mr-1 text-gold-deep" aria-hidden="true" />{duration(s.minutes, lang)}</span> : null}
+              {s.minutes ? <span><i className="ri-time-line mr-1 text-gold-deep" aria-hidden="true" />{timeLabel(s, lang)}</span> : null}
               {s.extras && <span className="hidden sm:inline">{tr(s.extras, lang)!.length} {lang === 'fr' ? 'options' : 'options'}</span>}
             </span>
           </span>
           <span className="shrink-0 text-right">
-            <span className="block font-display text-2xl text-royal md:text-[1.7rem]">{s.price ? money(s.price, lang) : t.common.quote}</span>
+            <span className="block font-display text-2xl text-royal md:text-[1.7rem]">{priceLabel(s, lang) ?? t.common.quote}</span>
           </span>
           <i className={`ri-arrow-down-s-line shrink-0 text-2xl text-royal transition-transform duration-500 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
         </button>

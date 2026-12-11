@@ -21,8 +21,8 @@ export default function About() {
             <div className="mt-8" data-reveal><Signature className="h-32 w-auto" /></div>
           </div>
           <div className="grid grid-cols-2 gap-4 lg:col-span-6">
-            <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal><Img src="/media/lulu/salon-wall-clean.webp" alt={lang === 'fr' ? 'Le mur du salon Lulu Hair : logo et lumière dorée' : 'The Lulu Hair salon wall: logo and golden light'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" /></div>
-            <div className="zoom mt-14 overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal data-reveal-delay="2"><Img src="/media/lulu/marley-twists-long.webp" alt={lang === 'fr' ? 'Longues Marley twists brun foncé' : 'Long dark brown Marley twists'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" /></div>
+            <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal><Img src="/media/lulu/lulu-portrait.webp" alt={lang === 'fr' ? 'Lucrece (Lulu) en train de finir de longues tresses cuivrées' : 'Lucrece (Lulu) finishing long copper braids'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover object-top" /></div>
+            <div className="zoom mt-14 overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal data-reveal-delay="2"><Img src="/media/lulu/salon-wall-clean.webp" alt={lang === 'fr' ? 'Le mur du salon Lulu Hair : logo et lumière dorée' : 'The Lulu Hair salon wall: logo and golden light'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" /></div>
           </div>
         </div>
       </section>

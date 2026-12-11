@@ -17,6 +17,38 @@
       },
       "services": [
         {
+          "id": "jumbo-braids",
+          "setmore": "6cfb22f1-51e0-4ec4-a2a5-1c9fc4b8eed2",
+          "name": {
+            "fr": "Tresses knotless jumbo",
+            "en": "Jumbo knotless braids"
+          },
+          "minutes": 150,
+          "price": 120,
+          "desc": {
+            "fr": "Tresses knotless ou box braids jumbo.",
+            "en": "Jumbo knotless or box braids."
+          },
+          "extras": {
+            "fr": [
+              "Extensions incluses : + 30 $",
+              "Longueur taille ou fesses en option",
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Extensions included: + $30",
+              "Waist or butt length (optional)",
+              "Price adjusted for length"
+            ]
+          },
+          "image": "/media/lulu/knotless-large-black.webp",
+          "alt": {
+            "fr": "Grosses tresses knotless noires jusqu’à la taille",
+            "en": "Jumbo black knotless braids, waist length"
+          },
+          "minutesTo": 180
+        },
+        {
           "id": "large-knotless",
           "setmore": "ce3b6b4a-5b42-43e5-8fc4-7e6097f3b909",
           "name": {
@@ -24,26 +56,29 @@
             "en": "Large knotless braids"
           },
           "minutes": 180,
-          "price": 120,
+          "price": 150,
           "desc": {
             "fr": "Grandes tresses sans nœuds ou box braids.",
             "en": "Large knotless or box braids."
           },
           "extras": {
             "fr": [
-              "Extensions incluses : + 25 $",
+              "Extensions incluses : + 30 $",
+              "Longueur taille ou fesses en option",
               "Prix ajusté selon la longueur"
             ],
             "en": [
-              "Extensions included: + $25",
+              "Extensions included: + $30",
+              "Waist or butt length (optional)",
               "Price adjusted for length"
             ]
           },
-          "image": "/media/lulu/knotless-large-black.webp",
+          "image": "/media/lulu/knotless-copper-curly-ends.webp",
           "alt": {
-            "fr": "Femme de profil portant de longues tresses",
-            "en": "Woman in profile wearing long braids"
-          }
+            "fr": "Grandes tresses knotless cuivrées aux pointes bouclées",
+            "en": "Large copper knotless braids with curly ends"
+          },
+          "minutesTo": 240
         },
         {
           "id": "medium-knotless",
@@ -53,25 +88,60 @@
             "en": "Medium knotless braids"
           },
           "minutes": 240,
-          "price": 150,
+          "price": 200,
           "desc": {
             "fr": "Tresses sans nœuds (ou box braids) de taille moyenne.",
             "en": "Medium-size knotless (or box) braids."
           },
           "extras": {
             "fr": [
-              "Extensions incluses : + 25 $",
+              "Extensions incluses : + 30 $",
+              "Longueur taille ou fesses en option",
               "Prix ajusté selon la longueur"
             ],
             "en": [
-              "Extensions included: + $25",
+              "Extensions included: + $30",
+              "Waist or butt length (optional)",
+              "Price adjusted for length"
+            ]
+          },
+          "image": "/media/lulu/knotless-classic.webp",
+          "alt": {
+            "fr": "Tresses knotless moyennes aux raies carrées",
+            "en": "Medium knotless braids with square parts"
+          },
+          "minutesTo": 300
+        },
+        {
+          "id": "small-medium-knotless",
+          "setmore": "",
+          "name": {
+            "fr": "Tresses knotless petites-moyennes",
+            "en": "Small-medium knotless braids"
+          },
+          "minutes": 330,
+          "minutesTo": 390,
+          "price": 230,
+          "desc": {
+            "fr": "Tresses knotless ou box braids petites-moyennes.",
+            "en": "Small-medium knotless or box braids."
+          },
+          "extras": {
+            "fr": [
+              "Extensions incluses : + 30 $",
+              "Longueur taille ou fesses en option",
+              "Prix ajusté selon la longueur"
+            ],
+            "en": [
+              "Extensions included: + $30",
+              "Waist or butt length (optional)",
               "Price adjusted for length"
             ]
           },
           "image": "/media/lulu/knotless-medium-side.webp",
           "alt": {
-            "fr": "Femme aux longues tresses fines, les yeux fermés",
-            "en": "Woman with long fine braids, eyes closed"
+            "fr": "Tresses knotless petites-moyennes, raies nettes",
+            "en": "Small-medium knotless braids with neat parts"
           }
         },
         {
@@ -82,55 +152,30 @@
             "en": "Small knotless braids"
           },
           "minutes": 450,
-          "price": 230,
+          "price": 250,
           "desc": {
             "fr": "Petites tresses « knotless » ou « box braids ».",
             "en": "Small knotless or box braids."
           },
           "extras": {
             "fr": [
-              "Extensions incluses : + 25 $",
+              "Extensions incluses : + 30 $",
+              "Longueur taille ou fesses en option",
               "Prix ajusté selon la longueur"
             ],
             "en": [
-              "Extensions included: + $25",
+              "Extensions included: + $30",
+              "Waist or butt length (optional)",
               "Price adjusted for length"
             ]
           },
           "image": "/media/lulu/knotless-long-salon.webp",
           "alt": {
-            "fr": "Dos d'une femme aux longues tresses fines dans un jardin",
-            "en": "Back view of a woman with long fine braids in a garden"
-          }
-        },
-        {
-          "id": "jumbo-braids",
-          "setmore": "6cfb22f1-51e0-4ec4-a2a5-1c9fc4b8eed2",
-          "name": {
-            "fr": "Tresses jumbo",
-            "en": "Jumbo braids"
+            "fr": "Longues petites tresses knotless noires",
+            "en": "Long small black knotless braids"
           },
-          "minutes": 150,
-          "price": 100,
-          "desc": {
-            "fr": "Tresses knotless ou box braids format jumbo.",
-            "en": "Jumbo knotless or box braids."
-          },
-          "extras": {
-            "fr": [
-              "Extensions incluses : + 25 $",
-              "Prix ajusté selon la longueur"
-            ],
-            "en": [
-              "Extensions included: + $25",
-              "Price adjusted for length"
-            ]
-          },
-          "image": "/media/lulu/jumbo-box-braids.webp",
-          "alt": {
-            "fr": "Grosses tresses box braids noires, raies en losanges",
-            "en": "Large black box braids with diamond parts"
-          }
+          "minutesTo": 510,
+          "priceTo": 270
         },
         {
           "id": "french-curl",
@@ -162,6 +207,312 @@
       ]
     },
     {
+      "id": "fulani",
+      "name": {
+        "fr": "Tresses Fulani",
+        "en": "Fulani braids"
+      },
+      "tagline": {
+        "fr": "Nattes collées et tresses : le style signature, en 9 versions.",
+        "en": "Cornrows meet braids: the signature look, in 9 versions."
+      },
+      "image": "/media/lulu/fulani-lemonade.webp",
+      "alt": {
+        "fr": "Tresses Fulani lemonade noires",
+        "en": "Black Fulani lemonade braids"
+      },
+      "services": [
+        {
+          "id": "fulani-neck",
+          "setmore": "e1f3bb5b-5f23-4f45-8c3f-ba60cac93680",
+          "name": {
+            "fr": "Tresses Fulani longueur cou",
+            "en": "Neck-length Fulani braids"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 150,
+          "desc": {
+            "fr": "Un carré Fulani net : nattes collées dessinées, tresses à la hauteur du cou.",
+            "en": "A sharp Fulani bob: designed cornrows, braids at neck length."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-neck.webp",
+          "alt": {
+            "fr": "Carré de tresses Fulani aux nattes dessinées",
+            "en": "Fulani braids bob with designed cornrows"
+          }
+        },
+        {
+          "id": "fulani-lemonade",
+          "setmore": "",
+          "name": {
+            "fr": "Tresses Fulani lemonade",
+            "en": "Fulani lemonade braids"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 180,
+          "desc": {
+            "fr": "Nattes collées sur le côté façon lemonade, longues tresses fines.",
+            "en": "Side-swept lemonade cornrows with long fine braids."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-lemonade.webp",
+          "alt": {
+            "fr": "Tresses Fulani lemonade noires et baby hair sculptés",
+            "en": "Black Fulani lemonade braids with sculpted edges"
+          }
+        },
+        {
+          "id": "fulani-lemonade-boho",
+          "setmore": "",
+          "name": {
+            "fr": "Tresses Fulani lemonade boho",
+            "en": "Lemonade Fulani boho braids"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 180,
+          "desc": {
+            "fr": "Le motif lemonade, avec des boucles boho mi-longues.",
+            "en": "The lemonade pattern with mid-length boho curls."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-lemonade-boho.webp",
+          "alt": {
+            "fr": "Nattes lemonade en motifs et boucles boho",
+            "en": "Lemonade cornrow pattern with boho curls"
+          }
+        },
+        {
+          "id": "fulani-lemonade-twist",
+          "setmore": "",
+          "name": {
+            "fr": "Fulani lemonade twists (mi-dos)",
+            "en": "Lemonade Fulani twists (mid-back)"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 180,
+          "desc": {
+            "fr": "Nattes lemonade et twists, longueur mi-dos.",
+            "en": "Lemonade cornrows with twists, mid-back length."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-lemonade-twist.webp",
+          "alt": {
+            "fr": "Fulani lemonade twists blondes, longueur mi-dos",
+            "en": "Blonde lemonade Fulani twists, mid-back length"
+          }
+        },
+        {
+          "id": "fulani-stitch",
+          "setmore": "",
+          "name": {
+            "fr": "Tresses Fulani stitch",
+            "en": "Fulani stitch braids"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 200,
+          "desc": {
+            "fr": "Nattes stitch aux lignes nettes, tresses aux pointes bouclées.",
+            "en": "Stitch cornrows with crisp lines, braids with curly ends."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-stitch.webp",
+          "alt": {
+            "fr": "Tresses Fulani stitch brun et blond aux pointes bouclées",
+            "en": "Brown and blonde Fulani stitch braids with curly ends"
+          }
+        },
+        {
+          "id": "fulani-beads",
+          "setmore": "",
+          "name": {
+            "fr": "Tresses Fulani avec perles",
+            "en": "Fulani braids with beads"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 200,
+          "desc": {
+            "fr": "Le classique Fulani, orné de perles en bois.",
+            "en": "The classic Fulani look, finished with wooden beads."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-beads.webp",
+          "alt": {
+            "fr": "Tresses Fulani noires ornées de perles",
+            "en": "Black Fulani braids finished with beads"
+          }
+        },
+        {
+          "id": "fulani-twist",
+          "setmore": "",
+          "name": {
+            "fr": "Fulani avec twists",
+            "en": "Fulani with twists"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 200,
+          "desc": {
+            "fr": "Nattes Fulani à l’avant, twists à l’arrière.",
+            "en": "Fulani cornrows in front, twists at the back."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-twist.webp",
+          "alt": {
+            "fr": "Fulani avec longues twists noires",
+            "en": "Fulani cornrows with long black twists"
+          }
+        },
+        {
+          "id": "fulani-style",
+          "setmore": "",
+          "name": {
+            "fr": "Fulani style",
+            "en": "Fulani style"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 230,
+          "desc": {
+            "fr": "Longues tresses Fulani aux pointes en boucles.",
+            "en": "Long Fulani braids with curled ends."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-style.webp",
+          "alt": {
+            "fr": "Longues tresses Fulani noires aux pointes bouclées",
+            "en": "Long black Fulani braids with curled ends"
+          }
+        },
+        {
+          "id": "fulani-bohemian",
+          "setmore": "",
+          "name": {
+            "fr": "Tresses Fulani bohème",
+            "en": "Fulani bohemian braids"
+          },
+          "minutes": 330,
+          "minutesTo": 360,
+          "price": 230,
+          "desc": {
+            "fr": "Nattes en motifs, tresses et mèches bouclées bohèmes.",
+            "en": "Patterned cornrows with braids and bohemian curls."
+          },
+          "extras": {
+            "fr": [
+              "Moitié relevée / moitié détachée : tresses et nattes collées",
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 25 $"
+            ],
+            "en": [
+              "Half up / half down: braids and cornrows",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $25"
+            ]
+          },
+          "image": "/media/lulu/fulani-bohemian.webp",
+          "alt": {
+            "fr": "Tresses Fulani bohème, nattes en motifs",
+            "en": "Fulani bohemian braids with patterned cornrows"
+          }
+        }
+      ]
+    },
+    {
       "id": "boho",
       "name": {
         "fr": "Boho braids",
@@ -171,10 +522,10 @@
         "fr": "Des tresses parsemées de boucles libres, romantiques et légères.",
         "en": "Braids with loose curls running through: romantic and light."
       },
-      "image": "/media/lulu/boho-curly-braids.webp",
+      "image": "/media/lulu/boho-medium.webp",
       "alt": {
-        "fr": "Longues boho braids bouclées, noires aux reflets caramel",
-        "en": "Long curly boho braids, black with caramel highlights"
+        "fr": "Boho braids aux reflets caramel",
+        "en": "Boho braids with caramel highlights"
       },
       "services": [
         {
@@ -185,20 +536,29 @@
             "en": "Jumbo boho"
           },
           "minutes": 200,
-          "price": 150,
+          "price": 180,
           "desc": {
-            "fr": "Boho braids format jumbo, rapides et spectaculaires.",
-            "en": "Jumbo boho braids: quick and striking."
+            "fr": "Tresses aux mèches bouclées, légères et romantiques.",
+            "en": "Braids with curly strands, light and romantic."
           },
           "extras": {
             "fr": [
-              "Mi-dos : − 20 $",
-              "Longueur supplémentaire : + 25 $"
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 20 $",
+              "Longueur extra : + 25 $",
+              "Twists : + 30 $"
             ],
             "en": [
-              "Middle back: − $20",
-              "Extra length: + $25"
+              "Waist or butt length (optional)",
+              "Middle-back length: − $20",
+              "Extra length: + $25",
+              "Twists: + $30"
             ]
+          },
+          "image": "/media/lulu/boho-jumbo.webp",
+          "alt": {
+            "fr": "Boho jumbo noires aux longues boucles",
+            "en": "Jumbo black boho braids with long curls"
           }
         },
         {
@@ -209,22 +569,29 @@
             "en": "Large boho braids"
           },
           "minutes": 340,
-          "price": 180,
+          "price": 200,
           "desc": {
-            "fr": "Grandes boho braids avec boucles libres.",
-            "en": "Large boho braids with loose curls."
+            "fr": "Tresses aux mèches bouclées, légères et romantiques.",
+            "en": "Braids with curly strands, light and romantic."
           },
           "extras": {
             "fr": [
-              "Mi-dos : − 20 $",
-              "Longueur supplémentaire : + 25 $",
-              "Torsades (twists) : + 30 $"
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 20 $",
+              "Longueur extra : + 25 $",
+              "Twists : + 30 $"
             ],
             "en": [
-              "Middle back: − $20",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $20",
               "Extra length: + $25",
               "Twists: + $30"
             ]
+          },
+          "image": "/media/lulu/boho-large.webp",
+          "alt": {
+            "fr": "Grandes boho braids noires aux mèches ondulées",
+            "en": "Large black boho braids with wavy strands"
           }
         },
         {
@@ -235,27 +602,62 @@
             "en": "Medium boho braids"
           },
           "minutes": 300,
-          "price": 200,
+          "price": 220,
           "desc": {
-            "fr": "Boho braids de taille moyenne : l'équilibre parfait entre volume et légèreté.",
-            "en": "Medium boho braids: the perfect balance of volume and lightness."
+            "fr": "Tresses aux mèches bouclées, légères et romantiques.",
+            "en": "Braids with curly strands, light and romantic."
           },
           "extras": {
             "fr": [
-              "Mi-dos : − 20 $",
-              "Longueur supplémentaire : + 25 $",
-              "Torsades (twists) : + 30 $"
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 20 $",
+              "Longueur extra : + 25 $",
+              "Twists : + 30 $"
             ],
             "en": [
-              "Middle back: − $20",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $20",
               "Extra length: + $25",
               "Twists: + $30"
             ]
           },
-          "image": "/media/lulu/boho-curly-braids.webp",
+          "image": "/media/lulu/boho-medium.webp",
           "alt": {
-            "fr": "Longues boho braids bouclées aux reflets caramel",
-            "en": "Long curly boho braids with caramel highlights"
+            "fr": "Boho braids moyennes, boucles aux reflets caramel",
+            "en": "Medium boho braids with caramel-highlight curls"
+          }
+        },
+        {
+          "setmore": "",
+          "id": "small-medium-boho",
+          "name": {
+            "fr": "Boho braids petites-moyennes",
+            "en": "Small-medium boho braids"
+          },
+          "minutes": 390,
+          "price": 250,
+          "extras": {
+            "fr": [
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 20 $",
+              "Longueur extra : + 25 $",
+              "Twists : + 30 $"
+            ],
+            "en": [
+              "Waist or butt length (optional)",
+              "Middle-back length: − $20",
+              "Extra length: + $25",
+              "Twists: + $30"
+            ]
+          },
+          "image": "/media/lulu/boho-small-medium.webp",
+          "alt": {
+            "fr": "Boho braids bordeaux petites-moyennes",
+            "en": "Burgundy small-medium boho braids"
+          },
+          "desc": {
+            "fr": "Tresses aux mèches bouclées, légères et romantiques.",
+            "en": "Braids with curly strands, light and romantic."
           }
         },
         {
@@ -265,23 +667,30 @@
             "fr": "Petites boho braids",
             "en": "Small boho braids"
           },
-          "minutes": 420,
-          "price": 280,
+          "minutes": 440,
+          "price": 300,
           "desc": {
-            "fr": "Petites boho braids, fines et pleines de boucles.",
-            "en": "Small boho braids: fine and full of curls."
+            "fr": "Tresses aux mèches bouclées, légères et romantiques.",
+            "en": "Braids with curly strands, light and romantic."
           },
           "extras": {
             "fr": [
-              "Mi-dos : − 20 $",
-              "Longueur supplémentaire : + 25 $",
-              "Torsades (twists) : + 30 $"
+              "Longueur taille ou fesses en option",
+              "Longueur mi-dos : − 20 $",
+              "Longueur extra : + 25 $",
+              "Twists : + 30 $"
             ],
             "en": [
-              "Middle back: − $20",
+              "Waist or butt length (optional)",
+              "Middle-back length: − $20",
               "Extra length: + $25",
               "Twists: + $30"
             ]
+          },
+          "image": "/media/lulu/boho-small.webp",
+          "alt": {
+            "fr": "Petites boho braids noires, très longues",
+            "en": "Very long small black boho braids"
           }
         }
       ]
@@ -327,33 +736,6 @@
           "alt": {
             "fr": "Nattes collées en motifs courbes",
             "en": "Curved design cornrows"
-          }
-        },
-        {
-          "id": "fulani",
-          "setmore": "e1f3bb5b-5f23-4f45-8c3f-ba60cac93680",
-          "name": {
-            "fr": "Tresses Fulani",
-            "en": "Fulani braids"
-          },
-          "minutes": 300,
-          "price": 150,
-          "desc": {
-            "fr": "Coiffure mi-attachée : nattes collées sur le devant et tresses à l'arrière.",
-            "en": "Half up, half down: cornrows at the front and braids behind."
-          },
-          "extras": {
-            "fr": [
-              "Prix ajusté selon la longueur"
-            ],
-            "en": [
-              "Price adjusted for length"
-            ]
-          },
-          "image": "https://images.pexels.com/photos/33603048/pexels-photo-33603048.jpeg",
-          "alt": {
-            "fr": "Femme aux longues tresses sur fond rouge",
-            "en": "Woman with long braids against a red background"
           }
         },
         {
@@ -512,17 +894,17 @@
           "minutes": 120,
           "price": 100,
           "desc": {
-            "fr": "Légères, peu de tension, idéales pour les cheveux naturels. Prix pour des twists small medium sur cheveux naturels.",
-            "en": "Lightweight, low tension, great for natural hair. Price for small medium twists on natural hair."
+            "fr": "Légères, faible tension, idéales pour les cheveux naturels. Comprend des twists petites-moyennes sur cheveux naturels.",
+            "en": "Lightweight, low tension and great for natural hair. Includes small-medium twists on natural hair."
           },
           "extras": {
             "fr": [
-              "Taille small : + 25 $",
-              "Small avec extensions ajoutées : + 25 $ (apportez du kinky, ou Lulu le fournit)"
+              "Petite taille : + 25 $",
+              "Petites extensions ajoutées : + 25 $ (mèches kinky seulement ; Lulu peut les fournir)"
             ],
             "en": [
               "Small size: + $25",
-              "Small with added extensions: + $25 (bring kinky hair, or Lulu provides it)"
+              "Small added extensions: + $25 (kinky hair only; Lulu can provide it)"
             ]
           },
           "image": "https://images.pexels.com/photos/30091514/pexels-photo-30091514.jpeg",
@@ -624,10 +1006,10 @@
         "fr": "Des nattes nettes pour monsieur, des tresses douces pour les petits.",
         "en": "Clean cornrows for him, gentle braids for the little ones."
       },
-      "image": "https://images.pexels.com/photos/41091531/pexels-photo-41091531.jpeg",
+      "image": "/media/lulu/men-cornrows.webp",
       "alt": {
-        "fr": "Homme souriant aux nattes collées et lunettes",
-        "en": "Smiling man with cornrows and glasses"
+        "fr": "Nattes collées homme, raies nettes",
+        "en": "Men's cornrows with clean parts"
       },
       "services": [
         {
@@ -640,8 +1022,8 @@
           "minutes": 120,
           "price": 80,
           "desc": {
-            "fr": "Nattes collées pour homme, raies nettes et précises. Prix sur cheveux naturels uniquement.",
-            "en": "Neat men's cornrows with clean, precise parts. Price on natural hair only."
+            "fr": "Nattes collées homme nettes, raies propres et points précis. Prix sur cheveux naturels seulement.",
+            "en": "Neat men's cornrows with clean parts, precisely stitched. Price on natural hair only."
           },
           "extras": {
             "fr": [
@@ -651,11 +1033,12 @@
               "Added extensions: + $30"
             ]
           },
-          "image": "https://images.pexels.com/photos/41091531/pexels-photo-41091531.jpeg",
+          "image": "/media/lulu/men-cornrows.webp",
           "alt": {
-            "fr": "Homme souriant aux nattes collées",
-            "en": "Smiling man with cornrows"
-          }
+            "fr": "Nattes collées homme, raies nettes",
+            "en": "Men's cornrows with clean parts"
+          },
+          "priceTo": 120
         },
         {
           "id": "kids-braids",

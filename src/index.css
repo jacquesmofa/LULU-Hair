@@ -75,3 +75,9 @@
 .plum-glow { background: radial-gradient(900px 500px at 80% 0%, rgba(142,92,208,.28), transparent 60%), radial-gradient(700px 420px at 0% 100%, rgba(207,166,94,.16), transparent 60%), #23132F; }
 .progress { transform-origin: 0 50%; }
 .no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Signature collections: cards rise in one after another when a tab is chosen */
+@keyframes sig-rise { from { opacity: 0; transform: translateY(26px) scale(.97); } to { opacity: 1; transform: none; } }
+.sig-card { animation: sig-rise .8s cubic-bezier(.2,.7,.2,1) backwards; }
+.sig-in { animation: sig-rise .6s cubic-bezier(.2,.7,.2,1) backwards; }
+@media (prefers-reduced-motion: reduce) { .sig-card, .sig-in { animation: none; } }

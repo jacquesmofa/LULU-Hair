@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { categories, fromPrice } from '../lib/booking';
+import { categories, fromPrice, priceLabel, timeLabel } from '../lib/booking';
 import { duration, money, tr, useLang } from '../lib/i18n';
 import Img from './Img';
 
@@ -34,13 +34,13 @@ export default function StyleFinder() {
             <Link to={c.quote ? to('services') + `#${c.id}` : `${to('book')}?style=${s.id}`} className="group block">
               <span className="zoom relative block overflow-hidden rounded-[999px_999px_22px_22px] bg-marble">
                 <Img src={s.image || c.image} alt={tr(s.alt || c.alt, lang) || ''} width={520} ratio={1.3} sizes="(min-width:1024px) 22vw, 46vw" className="aspect-[10/13] w-full object-cover" />
-                <span className="absolute right-3 top-3 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-royal backdrop-blur">{s.price ? money(s.price, lang) : t.common.quote}</span>
+                <span className="absolute right-3 top-3 rounded-full bg-white/90 px-3 py-1 text-sm font-bold text-royal backdrop-blur">{s.price ? priceLabel(s, lang) : t.common.quote}</span>
                 <span className="absolute inset-x-3 bottom-3 flex translate-y-2 items-center justify-center gap-2 rounded-full bg-royal py-2.5 text-sm font-bold text-porcelain opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:translate-y-0 group-focus-visible:opacity-100">
                   {c.quote ? t.common.askQuote : t.common.bookThis} <i className="ri-arrow-right-up-line" aria-hidden="true" />
                 </span>
               </span>
               <span className="mt-4 block font-display text-xl leading-tight text-ink md:text-2xl">{tr(s.name, lang)}</span>
-              <span className="mt-1 block text-sm font-medium text-mauve">{tr(c.name, lang)}{s.minutes ? ` · ${duration(s.minutes, lang)}` : ''}</span>
+              <span className="mt-1 block text-sm font-medium text-mauve">{tr(c.name, lang)}{s.minutes ? ` · ${timeLabel(s, lang)}` : ''}</span>
             </Link>
           </li>
         ))}
