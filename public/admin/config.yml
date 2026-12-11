@@ -164,6 +164,14 @@ collections:
                         label: "En"
                         required: false
                         widget: "string"
+                  - name: "minutesTo"
+                    label: "Minutes to"
+                    required: false
+                    widget: "number"
+                  - name: "priceTo"
+                    label: "Price to"
+                    required: false
+                    widget: "number"
               - name: "quote"
                 label: "Quote"
                 required: false
@@ -335,6 +343,10 @@ collections:
                 label: "Map embed"
                 required: false
                 widget: "string"
+              - name: "calendar"
+                label: "Calendar"
+                required: false
+                widget: "boolean"
           - name: "booking"
             label: "Booking"
             required: false
@@ -767,6 +779,22 @@ collections:
                 label: "Final text"
                 required: false
                 widget: "text"
+              - name: "knotEyebrow"
+                label: "Knot eyebrow"
+                required: false
+                widget: "string"
+              - name: "knotFrom"
+                label: "Knot from"
+                required: false
+                widget: "string"
+              - name: "sigTitle"
+                label: "Sig title"
+                required: false
+                widget: "string"
+              - name: "sigCta"
+                label: "Sig cta"
+                required: false
+                widget: "string"
           - name: "services"
             label: "Services"
             required: false
@@ -881,8 +909,32 @@ collections:
                 label: "Help text"
                 required: false
                 widget: "text"
+              - name: "waBookNote"
+                label: "Wa book note"
+                required: false
+                widget: "text"
               - name: "bramptonNote"
                 label: "Brampton note"
+                required: false
+                widget: "string"
+              - name: "homeTitle"
+                label: "Home title"
+                required: false
+                widget: "string"
+              - name: "homeSub"
+                label: "Home sub"
+                required: false
+                widget: "string"
+              - name: "homeNote"
+                label: "Home note"
+                required: false
+                widget: "text"
+              - name: "homeCta"
+                label: "Home cta"
+                required: false
+                widget: "string"
+              - name: "homeWa"
+                label: "Home wa"
                 required: false
                 widget: "string"
           - name: "gallery"
@@ -1427,6 +1479,22 @@ collections:
                 label: "Final text"
                 required: false
                 widget: "text"
+              - name: "knotEyebrow"
+                label: "Knot eyebrow"
+                required: false
+                widget: "string"
+              - name: "knotFrom"
+                label: "Knot from"
+                required: false
+                widget: "string"
+              - name: "sigTitle"
+                label: "Sig title"
+                required: false
+                widget: "string"
+              - name: "sigCta"
+                label: "Sig cta"
+                required: false
+                widget: "string"
           - name: "services"
             label: "Services"
             required: false
@@ -1541,8 +1609,32 @@ collections:
                 label: "Help text"
                 required: false
                 widget: "string"
+              - name: "waBookNote"
+                label: "Wa book note"
+                required: false
+                widget: "text"
               - name: "bramptonNote"
                 label: "Brampton note"
+                required: false
+                widget: "string"
+              - name: "homeTitle"
+                label: "Home title"
+                required: false
+                widget: "string"
+              - name: "homeSub"
+                label: "Home sub"
+                required: false
+                widget: "string"
+              - name: "homeNote"
+                label: "Home note"
+                required: false
+                widget: "text"
+              - name: "homeCta"
+                label: "Home cta"
+                required: false
+                widget: "string"
+              - name: "homeWa"
+                label: "Home wa"
                 required: false
                 widget: "string"
           - name: "gallery"
