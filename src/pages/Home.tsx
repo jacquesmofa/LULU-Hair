@@ -6,6 +6,7 @@ import MirrorHero, { type HeroSlide } from '../components/MirrorHero';
 import StyleFinder from '../components/StyleFinder';
 import Heading from '../components/Heading';
 import Img from '../components/Img';
+import BgVideo from '../components/BgVideo';
 import Braid from '../components/Braid';
 import Locations from '../components/Locations';
 import { Crown, Signature } from '../components/Logo';
@@ -83,27 +84,35 @@ export default function Home() {
         </div>
       </div>
 
-      {/* ── Intro: more than a hairstyle ── */}
-      <section className="bg-porcelain py-24 md:py-32">
-        <div className="wrap grid items-center gap-14 lg:grid-cols-12">
-          <div className="relative lg:col-span-6">
-            <div className="grid grid-cols-2 gap-4">
-              <div className="zoom overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal>
-                <Img src="/media/lulu/lulu-portrait.webp" alt={lang === 'fr' ? 'Lucrece (Lulu) en train de finir de longues tresses cuivrées' : 'Lucrece (Lulu) finishing long copper braids'} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover object-top" />
-              </div>
-              <div className="zoom mt-16 overflow-hidden rounded-[999px_999px_24px_24px]" data-reveal data-reveal-delay="2">
-                <Img src="/media/lulu/knotless-copper-curly-ends.webp" alt={photo('knotless-copper-curly-ends').alt[lang]} width={640} sizes="(min-width:1024px) 22vw, 45vw" className="aspect-[3/4] w-full object-cover" />
-              </div>
-            </div>
-            <div className="absolute -bottom-6 left-1/2 flex h-28 w-28 -translate-x-1/2 flex-col items-center justify-center rounded-full bg-plum text-center shadow-[0_20px_50px_-20px_rgba(35,19,47,.9)]" data-reveal data-reveal-delay="3">
-              <Crown className="h-4 w-6" id="ic" />
-              <span className="mt-1 font-script text-3xl leading-none text-gold-bright">Lulu</span>
-            </div>
-          </div>
-          <div className="lg:col-span-6">
+      {/* ── Intro: more than a hairstyle. Lulu's own video of a finished set plays behind it ── */}
+      <section className="relative isolate overflow-hidden bg-porcelain py-24 md:py-32 lg:min-h-[52rem]">
+        {/* desktop: the video fills the right side and melts into the page */}
+        <div className="absolute inset-y-0 right-0 -z-10 hidden w-[60%] lg:block" aria-hidden="true">
+          <BgVideo name="lulu-braids-loop" className="h-full w-full object-cover object-[50%_30%]" />
+          <span className="absolute inset-0 bg-gradient-to-r from-porcelain from-0% via-porcelain/0 via-[38%] to-transparent" />
+          <span className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-porcelain to-transparent" />
+          <span className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-porcelain/60 to-transparent" />
+        </div>
+        <div className="wrap grid items-center gap-14 [&>*]:min-w-0 lg:grid-cols-12">
+          <div className="lg:col-span-5">
             <Heading eyebrow={h.introEyebrow} heading={h.introTitle} />
             {h.introText.map((p, k) => <p key={k} className="mt-6 text-lg leading-relaxed text-mauve" data-reveal data-reveal-delay={String(k + 1)}>{p}</p>)}
             <Link to={to('about')} className="link-royal mt-8 inline-flex items-center gap-2" data-reveal>{h.introLink} <i className="ri-arrow-right-line" aria-hidden="true" /></Link>
+          </div>
+          <div className="relative lg:col-span-7 lg:min-h-[40rem]">
+            {/* phone and tablet: the video in a tall arch */}
+            <div className="overflow-hidden rounded-[999px_999px_28px_28px] shadow-[0_40px_80px_-40px_rgba(35,19,47,.6)] lg:hidden" aria-hidden="true">
+              <BgVideo name="lulu-braids-loop" className="aspect-[4/5] w-full object-cover object-[50%_35%]" />
+            </div>
+            <figure className="absolute -bottom-10 left-0 w-[46%] max-w-[17rem] lg:bottom-0 lg:left-2 lg:w-[16rem]" data-reveal data-reveal-delay="2">
+              <div className="overflow-hidden rounded-[999px_999px_24px_24px] border-[6px] border-porcelain shadow-[0_30px_60px_-25px_rgba(35,19,47,.7)]">
+                <Img src="/media/lulu/lulu-at-work.webp" alt={lang === 'fr' ? 'Lucrece (Lulu), souriante, présente de longues tresses knotless cuivrées qu’elle vient de terminer' : 'Lucrece (Lulu), smiling, shows long copper knotless braids she has just finished'} width={640} sizes="(min-width:1024px) 16rem, 46vw" className="aspect-[3/4] w-full object-cover object-top" />
+              </div>
+              <div className="absolute -right-5 -top-3 flex h-16 w-16 flex-col items-center justify-center rounded-full bg-plum lg:-right-8 lg:top-6 lg:h-24 lg:w-24 text-center shadow-[0_20px_50px_-20px_rgba(35,19,47,.9)]">
+                <Crown className="h-4 w-6" id="ic" />
+                <span className="mt-1 font-script text-2xl leading-none text-gold-bright lg:text-3xl">Lulu</span>
+              </div>
+            </figure>
           </div>
         </div>
       </section>

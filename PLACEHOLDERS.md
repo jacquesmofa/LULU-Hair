@@ -36,3 +36,7 @@ Large knotless 7190007 · medium knotless 18006319 · small knotless 35272483 ·
 ## Dec 11 update 2
 - **Longueuil salon added**: Salon Le Bon Sens, 1194, rue Joliette, Longueuil (QC) J4K 4W1 (address from Lulu). Bookings there go through WhatsApp, because her Setmore calendar is Mamba Salon's (Montréal). If she gets a calendar for Longueuil, set `calendar: true` for that location in site.json.
 - Still to send: her Setmore prices updated, and a Setmore entry for each new style.
+
+## Dec 11 update 3
+- **Home intro video** (public/media/lulu/video/): Lulu's own 34 s phone video, stabilized, cut to a 16 s silent loop (mist, braid flip, settle), colour-graded. It came through WhatsApp at 720p, so it is a little soft on large screens. Her original file (sent as a *document* in WhatsApp, or by email/Drive, so it is not compressed) would make it sharper.
+- **Lulu with a finished knotless set** (lulu-at-work.webp): her new photo, perspective straightened. Full straightened copy in brand/originals/.
