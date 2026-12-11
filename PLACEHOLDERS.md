@@ -39,4 +39,4 @@ Large knotless 7190007 · medium knotless 18006319 · small knotless 35272483 ·
 
 ## Dec 11 update 3
 - **Home intro video** (public/media/lulu/video/): Lulu's own 34 s phone video, stabilized, cut to a 16 s silent loop (mist, braid flip, settle), colour-graded. It came through WhatsApp at 720p, so it is a little soft on large screens. Her original file (sent as a *document* in WhatsApp, or by email/Drive, so it is not compressed) would make it sharper.
-- **Lulu with a finished knotless set** (lulu-at-work.webp): her new photo, perspective straightened. Full straightened copy in brand/originals/.
+- **Lulu with a finished knotless set** (lulu-at-work.webp): her new photo, perspective straightened, her room replaced by the Lulu Hair salon wall (same backdrop as her other branded photos). Full-size copies in brand/originals/.

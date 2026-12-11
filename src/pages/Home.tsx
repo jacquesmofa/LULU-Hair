@@ -106,9 +106,9 @@ export default function Home() {
             </div>
             <figure className="absolute -bottom-10 left-0 w-[46%] max-w-[17rem] lg:bottom-0 lg:left-2 lg:w-[16rem]" data-reveal data-reveal-delay="2">
               <div className="overflow-hidden rounded-[999px_999px_24px_24px] border-[6px] border-porcelain shadow-[0_30px_60px_-25px_rgba(35,19,47,.7)]">
-                <Img src="/media/lulu/lulu-at-work.webp" alt={lang === 'fr' ? 'Lucrece (Lulu), souriante, présente de longues tresses knotless cuivrées qu’elle vient de terminer' : 'Lucrece (Lulu), smiling, shows long copper knotless braids she has just finished'} width={640} sizes="(min-width:1024px) 16rem, 46vw" className="aspect-[3/4] w-full object-cover object-top" />
+                <Img src="/media/lulu/lulu-at-work.webp" alt={lang === 'fr' ? 'Lucrece (Lulu), souriante devant le mur Lulu Hair, présente de longues tresses knotless cuivrées qu’elle vient de terminer' : 'Lucrece (Lulu), smiling in front of the Lulu Hair wall, shows long copper knotless braids she has just finished'} width={640} sizes="(min-width:1024px) 16rem, 46vw" className="aspect-[3/4] w-full object-cover object-top" />
               </div>
-              <div className="absolute -right-5 -top-3 flex h-16 w-16 flex-col items-center justify-center rounded-full bg-plum lg:-right-8 lg:top-6 lg:h-24 lg:w-24 text-center shadow-[0_20px_50px_-20px_rgba(35,19,47,.9)]">
+              <div className="absolute -bottom-4 -right-5 flex h-16 w-16 flex-col items-center justify-center rounded-full bg-plum lg:-right-8 lg:bottom-8 lg:h-24 lg:w-24 text-center shadow-[0_20px_50px_-20px_rgba(35,19,47,.9)]">
                 <Crown className="h-4 w-6" id="ic" />
                 <span className="mt-1 font-script text-2xl leading-none text-gold-bright lg:text-3xl">Lulu</span>
               </div>
