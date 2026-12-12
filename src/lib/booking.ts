@@ -4,7 +4,7 @@ import { duration, money, type Lang } from './i18n';
 
 export type Service = {
   id: string; setmore: string; name: { fr: string; en: string }; minutes: number | null; minutesTo?: number; price: number | null; priceTo?: number;
-  desc: { fr: string; en: string }; extras?: { fr: string[]; en: string[] }; image?: string; alt?: { fr: string; en: string };
+  desc: { fr: string; en: string }; extras?: { fr: string[]; en: string[] }; image?: string; alt?: { fr: string; en: string }; gallery?: string[];
 };
 export type Category = {
   id: string; name: { fr: string; en: string }; tagline: { fr: string; en: string }; image: string; alt: { fr: string; en: string };
@@ -36,3 +36,6 @@ export const priceLabel = (s: Pick<Service, 'price' | 'priceTo'>, lang: Lang) =>
 /** "5 h 30 – 6 h 30" or "2 h". */
 export const timeLabel = (s: Pick<Service, 'minutes' | 'minutesTo'>, lang: Lang) =>
   s.minutes ? (s.minutesTo ? `${duration(s.minutes, lang)} – ${duration(s.minutesTo, lang)}` : duration(s.minutes, lang)) : null;
+
+/** Every photo of a style (main photo first), for the full-screen viewer. */
+export const stylePhotos = (s: Service, fallback?: string) => [s.image || fallback, ...(s.gallery ?? [])].filter((x): x is string => !!x);

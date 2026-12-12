@@ -172,6 +172,15 @@ collections:
                     label: "Price to"
                     required: false
                     widget: "number"
+                  - name: "gallery"
+                    label: "Gallery"
+                    required: false
+                    widget: "list"
+                    field:
+                      name: "item"
+                      label: "Item"
+                      required: false
+                      widget: "image"
               - name: "quote"
                 label: "Quote"
                 required: false

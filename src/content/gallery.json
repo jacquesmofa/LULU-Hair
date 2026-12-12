@@ -1,6 +1,118 @@
 {
   "photos": [
     {
+      "src": "/media/lulu/faux-locs-small-medium.webp",
+      "cat": "twists",
+      "alt": {
+        "fr": "Faux locs moyennes-petites noires, très longues, au salon Lulu Hair",
+        "en": "Very long black small-medium faux locs, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/faux-locs-medium.webp",
+      "cat": "twists",
+      "alt": {
+        "fr": "Faux locs moyennes vues de dos, raies carrées nettes, au salon Lulu Hair",
+        "en": "Medium faux locs from the back, clean square parts, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/miracle-knots.webp",
+      "cat": "twists",
+      "alt": {
+        "fr": "Miracle knots aux longues boucles naturelles, au salon Lulu Hair",
+        "en": "Miracle knots with long natural curls, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/feed-in-glasses.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Feed-ins en spirale et longues tresses, au salon Lulu Hair",
+        "en": "Swirl feed-ins with long braids, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/feed-in-back-swirl.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Feed-ins en vagues vues de dos, au salon Lulu Hair",
+        "en": "Wavy feed-ins from the back, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/feed-in-heart-design.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Feed-ins avec motif cœur et baby hair, au salon Lulu Hair",
+        "en": "Feed-ins with a heart design and laid edges, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/feed-in-waves.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Nattes collées en vagues, vues de dessus, au salon Lulu Hair",
+        "en": "Wavy cornrows seen from above, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/feed-in-boho-curls.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Feed-ins avec boucles boho, au salon Lulu Hair",
+        "en": "Feed-ins with boho curls, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/feed-in-baby-hair.webp",
+      "cat": "cornrows",
+      "alt": {
+        "fr": "Nattes collées en spirale et baby hair, au salon Lulu Hair",
+        "en": "Swirl cornrows with laid edges, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/men-cornrows-top.webp",
+      "cat": "men-kids",
+      "alt": {
+        "fr": "Nattes collées homme, vues de dessus, au salon Lulu Hair",
+        "en": "Men’s cornrows seen from above, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/men-cornrows-design.webp",
+      "cat": "men-kids",
+      "alt": {
+        "fr": "Nattes collées homme avec motif, au salon Lulu Hair",
+        "en": "Men’s cornrows with a design, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/men-twists-grid.webp",
+      "cat": "men-kids",
+      "alt": {
+        "fr": "Twists homme sur raies carrées croisées, au salon Lulu Hair",
+        "en": "Men’s twists on crossed square parts, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/men-box-braids-knots.webp",
+      "cat": "men-kids",
+      "alt": {
+        "fr": "Box braids homme avec nœuds, raies en losanges, au salon Lulu Hair",
+        "en": "Men’s box braids with knots and diamond parts, at the Lulu Hair salon"
+      }
+    },
+    {
+      "src": "/media/lulu/kids-cornrows-design.webp",
+      "cat": "men-kids",
+      "alt": {
+        "fr": "Petit garçon aux nattes collées en vagues, au salon Lulu Hair",
+        "en": "Little boy with wavy cornrows, at the Lulu Hair salon"
+      }
+    },
+    {
       "src": "/media/lulu/knotless-long-salon.webp",
       "cat": "knotless",
       "alt": {

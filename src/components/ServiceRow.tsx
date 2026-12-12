@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { tr, useLang } from '../lib/i18n';
-import { priceLabel, timeLabel, waHref, type Service } from '../lib/booking';
+import { priceLabel, stylePhotos, timeLabel, waHref, type Service } from '../lib/booking';
+import { PhotoStrip } from './StylePhotos';
 import Img from './Img';
 
 /** One style on the menu: name, time, price; opens to show the description and its options. */
@@ -32,10 +33,11 @@ export default function ServiceRow({ s, quote, fallbackImage }: { s: Service; qu
           <i className={`ri-arrow-down-s-line shrink-0 text-2xl text-royal transition-transform duration-500 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
         </button>
       </h3>
-      <div id={id} className={`grid transition-all duration-500 ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
+      <div id={id} inert={!open} className={`grid transition-all duration-500 ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
         <div className="overflow-hidden">
           <div className="border-t border-marble-line px-5 pb-6 pt-5 md:px-6">
             <p className="leading-relaxed text-mauve">{tr(s.desc, lang)}</p>
+            {img && <PhotoStrip photos={stylePhotos(s, fallbackImage)} alt={tr(s.alt, lang) || tr(s.name, lang) || ''} className="mt-4" />}
             {s.extras && (
               <>
                 <p className="mt-5 text-xs font-bold uppercase tracking-[0.22em] text-gold-deep">{t.common.options}</p>

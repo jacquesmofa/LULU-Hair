@@ -745,27 +745,42 @@
             "fr": "Feed-in / nattes vers l'arrière",
             "en": "Straight-back feed-ins / cornrows"
           },
-          "minutes": 180,
+          "minutes": 170,
           "price": 100,
           "desc": {
-            "fr": "Nattes collées simples et nettes, vers l'arrière. Longueur jusqu'à la taille ou aux fesses au choix.",
-            "en": "Simple, clean straight-back feed-ins. Waist or butt length optional."
+            "fr": "Feed-ins droites vers l’arrière, simples et nettes. Le prix varie selon le motif, le nombre de nattes et la longueur : voyez les photos.",
+            "en": "Simple, clean straight-back feed-ins. Price depends on the design, the number of braids and the length: see the photos."
           },
           "extras": {
             "fr": [
+              "Longueur taille ou fesses (en option)",
               "Pointes bouclées : + 20 $",
-              "Mèches bouclées boho : + 20 $"
+              "Boucles boho ajoutées : + 20 $"
             ],
             "en": [
+              "Waist or butt length (optional)",
               "Curly ends: + $20",
               "Boho added curls: + $20"
             ]
           },
-          "image": "https://images.pexels.com/photos/32426283/pexels-photo-32426283.jpeg",
+          "image": "/media/lulu/feed-in-glasses.webp",
           "alt": {
-            "fr": "Portrait d'une femme aux nattes collées dans une lumière chaude",
-            "en": "Portrait of a woman with cornrows in warm light"
-          }
+            "fr": "Feed-in cornrows avec motif en spirale et baby hair, au salon Lulu Hair",
+            "en": "Feed-in cornrows with a swirl design and laid edges, at the Lulu Hair salon"
+          },
+          "priceTo": 150,
+          "gallery": [
+            "/media/lulu/feed-in-back-swirl.webp",
+            "/media/lulu/feed-in-side-swirl.webp",
+            "/media/lulu/feed-in-crop-top.webp",
+            "/media/lulu/feed-in-waves.webp",
+            "/media/lulu/feed-in-baby-hair.webp",
+            "/media/lulu/feed-in-heart-design.webp",
+            "/media/lulu/feed-in-straight-back.webp",
+            "/media/lulu/feed-in-brown-long.webp",
+            "/media/lulu/feed-in-boho-curls.webp",
+            "/media/lulu/feed-in-pearls.webp"
+          ]
         },
         {
           "id": "wash-cornrows",
@@ -819,24 +834,24 @@
             "fr": "Marley twists",
             "en": "Marley twists"
           },
-          "minutes": 240,
-          "price": 180,
+          "minutes": 270,
+          "price": 200,
           "desc": {
-            "fr": "Torsades protectrices réalisées avec des extensions Marley pour un rendu plus volumineux, texture afro. Prix pour la taille moyenne.",
-            "en": "Protective twists made with Marley hair for a fuller, Afro-textured look. Price for medium size."
+            "fr": "Twists protectrices avec mèches Marley pour un rendu afro plus volumineux, différent des twists faites avec des mèches X-Pression. Prix pour la taille moyenne (longueur taille ou fesses en option).",
+            "en": "Protective twists done with Marley hair for a fuller, Afro-textured look, different from twists done with X-Pression braiding hair. Price is for medium size (waist or butt length optional)."
           },
           "extras": {
             "fr": [
-              "Small medium : + 25 $",
-              "Small : + 50 $",
-              "Mi-dos : − 20 $",
-              "Longueur supplémentaire : + 25 $",
+              "Moyennes-petites : + 30 $",
+              "Petites : + 50 $",
+              "Milieu du dos : − 20 $",
+              "Longueur extra : + 25 $",
               "Pointes bouclées : + 10 $",
               "Pointes en bantu knots : + 15 $",
-              "Mèches bouclées boho : + 20 $"
+              "Boucles boho ajoutées : + 20 $"
             ],
             "en": [
-              "Small medium: + $25",
+              "Small-medium: + $30",
               "Small: + $50",
               "Middle back: − $20",
               "Extra length: + $25",
@@ -894,17 +909,17 @@
           "minutes": 120,
           "price": 100,
           "desc": {
-            "fr": "Légères, faible tension, idéales pour les cheveux naturels. Comprend des twists petites-moyennes sur cheveux naturels.",
-            "en": "Lightweight, low tension and great for natural hair. Includes small-medium twists on natural hair."
+            "fr": "Légères, sans tension et idéales pour les cheveux naturels. Le prix comprend des twists moyennes-petites sur cheveux naturels.",
+            "en": "Lightweight, low tension and great for natural hair. Price includes small-medium twists on natural hair."
           },
           "extras": {
             "fr": [
               "Petite taille : + 25 $",
-              "Petites extensions ajoutées : + 25 $ (mèches kinky seulement ; Lulu peut les fournir)"
+              "Petites avec extensions ajoutées : + 25 $ (apportez des mèches kinky, ou Lulu les fournit)"
             ],
             "en": [
               "Small size: + $25",
-              "Small added extensions: + $25 (kinky hair only; Lulu can provide it)"
+              "Small with added extensions: + $25 (bring kinky hair, or Lulu can provide it)"
             ]
           },
           "image": "https://images.pexels.com/photos/30091514/pexels-photo-30091514.jpeg",
@@ -942,29 +957,31 @@
           "minutes": 240,
           "price": 200,
           "desc": {
-            "fr": "Une coiffure protectrice sans mèches à tresser, pour le rendu le plus naturel possible tout en préservant le confort et la santé du cheveu. Légère et sans tension. Prix pour la taille small medium.",
-            "en": "A protective style with no braiding hair, for the most natural look while protecting comfort and hair health. Lightweight and tension free. Price for small medium."
+            "fr": "Coiffure protectrice sans mèches à tresser, pour le rendu le plus naturel, en privilégiant le confort et la santé du cheveu. Prix affiché : taille moyenne-petite.",
+            "en": "A protective style with no braiding hair, for the most natural look while prioritizing comfort and hair health. Posted price is for small-medium."
           },
           "extras": {
             "fr": [
-              "Cheveux à commander chez iseehair, Tinashe hair ou tout autre vendeur",
+              "Légères et totalement sans tension",
+              "Les cheveux peuvent être commandés auprès de Lulu",
               "Cheveux naturels assez longs pour tresser (10 à 13 cm minimum) ; cheveux fraîchement défrisés déconseillés",
-              "Cheveux naturels plus longs que le mi-dos : + 25 $",
-              "Raie small : + 35 $",
-              "Extra small : + 60 $"
+              "Cheveux naturels plus longs que le milieu du dos : + 25 $",
+              "Petites raies : + 35 $",
+              "Très petites : + 60 $"
             ],
             "en": [
-              "Hair can be ordered from iseehair, Tinashe hair or any vendor",
+              "Lightweight and completely tension free",
+              "Hair can be ordered from Lulu",
               "Natural hair long enough to braid (4 to 5 inches minimum); freshly relaxed hair not recommended",
-              "Natural hair longer than middle back: + $25",
+              "Natural hair longer than mid-back: + $25",
               "Small parting: + $35",
               "Extra small: + $60"
             ]
           },
-          "image": "https://images.pexels.com/photos/40319895/pexels-photo-40319895.jpeg",
+          "image": "/media/lulu/miracle-knots.webp",
           "alt": {
-            "fr": "Femme souriante aux tresses et créoles",
-            "en": "Smiling woman with braids and hoop earrings"
+            "fr": "Miracle knots : longues boucles naturelles et raies nettes au salon Lulu Hair",
+            "en": "Miracle knots: long natural curls with clean parts at the Lulu Hair salon"
           }
         },
         {
@@ -974,25 +991,34 @@
             "fr": "Faux locs au crochet",
             "en": "Crochet faux locs"
           },
-          "minutes": 240,
+          "minutes": 180,
           "price": 150,
           "desc": {
-            "fr": "Prix pour la taille moyenne. Apportez vos faux locs déjà sous forme crochet (le prix ne comprend pas leur fabrication).",
-            "en": "Price for medium size. Bring your faux locs already in crochet form (the price does not include building them)."
+            "fr": "Faux locs au crochet. Apportez vos faux locs déjà en forme de crochet (ce prix ne comprend pas leur fabrication).",
+            "en": "Crochet faux locs. Bring your faux locs already in crochet form (this price does not include building them from scratch)."
           },
           "extras": {
             "fr": [
-              "Small medium : + 25 $"
+              "Moyennes : 3 h, 150 $",
+              "Moyennes-petites : 4 h, 200 $",
+              "Petites : 5 h, dès 250 $"
             ],
             "en": [
-              "Small medium: + $25"
+              "Medium: 3 h, $150",
+              "Small-medium: 4 h, $200",
+              "Small: 5 h, from $250"
             ]
           },
-          "image": "https://images.pexels.com/photos/12530818/pexels-photo-12530818.jpeg",
+          "image": "/media/lulu/faux-locs-small-medium.webp",
           "alt": {
-            "fr": "Femme souriante aux locs",
-            "en": "Smiling woman with locs"
-          }
+            "fr": "Longues faux locs moyennes-petites noires au salon Lulu Hair",
+            "en": "Long black small-medium faux locs at the Lulu Hair salon"
+          },
+          "minutesTo": 300,
+          "priceTo": 250,
+          "gallery": [
+            "/media/lulu/faux-locs-medium.webp"
+          ]
         }
       ]
     },
@@ -1022,8 +1048,8 @@
           "minutes": 120,
           "price": 80,
           "desc": {
-            "fr": "Nattes collées homme nettes, raies propres et points précis. Prix sur cheveux naturels seulement.",
-            "en": "Neat men's cornrows with clean parts, precisely stitched. Price on natural hair only."
+            "fr": "Nattes collées pour homme, raies nettes et tresses précises. Ce prix est pour cheveux naturels seulement.",
+            "en": "Neat men’s cornrows with clean parts, precisely stitched. This price is for natural hair only."
           },
           "extras": {
             "fr": [
@@ -1033,12 +1059,17 @@
               "Added extensions: + $30"
             ]
           },
-          "image": "/media/lulu/men-cornrows.webp",
+          "image": "/media/lulu/men-cornrows-top.webp",
           "alt": {
-            "fr": "Nattes collées homme, raies nettes",
-            "en": "Men's cornrows with clean parts"
+            "fr": "Nattes collées homme, raies droites et nettes, vues de dessus au salon Lulu Hair",
+            "en": "Men’s cornrows with straight, clean parts, seen from above at the Lulu Hair salon"
           },
-          "priceTo": 120
+          "priceTo": 120,
+          "gallery": [
+            "/media/lulu/men-cornrows-straight.webp",
+            "/media/lulu/men-cornrows-design.webp",
+            "/media/lulu/men-cornrows.webp"
+          ]
         },
         {
           "id": "kids-braids",
@@ -1053,10 +1084,10 @@
             "fr": "Tous les styles de tresses pour enfants. Le prix varie selon le style.",
             "en": "All braid styles for kids. Price varies with the style."
           },
-          "image": "https://images.pexels.com/photos/14670843/pexels-photo-14670843.jpeg",
+          "image": "/media/lulu/kids-cornrows-design.webp",
           "alt": {
-            "fr": "Petite fille aux nattes collées et perles",
-            "en": "Little girl with cornrows and beads"
+            "fr": "Petit garçon aux nattes collées en vagues, au salon Lulu Hair",
+            "en": "Little boy with wavy cornrows, at the Lulu Hair salon"
           }
         }
       ]

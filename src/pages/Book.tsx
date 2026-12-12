@@ -3,7 +3,8 @@ import { useSearchParams } from 'react-router-dom';
 import site from '../content/site.json';
 import PageHero from '../components/PageHero';
 import Img from '../components/Img';
-import { bookingUrl, categories, findService, fromPrice, priceLabel, timeLabel, waHref, type Category, type Service } from '../lib/booking';
+import { bookingUrl, categories, findService, fromPrice, priceLabel, stylePhotos, timeLabel, waHref, type Category, type Service } from '../lib/booking';
+import { PhotoStrip, ZoomPhoto } from '../components/StylePhotos';
 import { duration, money, tr, useLang } from '../lib/i18n';
 import { contact, telHref } from '../lib/contact';
 
@@ -128,11 +129,11 @@ export default function Book() {
             <div className="mt-12 grid gap-8 lg:grid-cols-12">
               <div className="lg:col-span-5">
                 <div className="overflow-hidden rounded-[2rem] bg-plum text-porcelain shadow-[0_40px_80px_-40px_rgba(35,19,47,.9)]">
-                  <div className="relative">
-                    <Img src={svc.image || cat.image} alt={tr(svc.alt || cat.alt, lang) || ''} width={800} ratio={0.75} sizes="(min-width:1024px) 34vw, 100vw" className="aspect-[4/3] w-full object-cover" />
-                    <span className="absolute inset-0 bg-gradient-to-t from-plum to-transparent" aria-hidden="true" />
+                  <ZoomPhoto photos={stylePhotos(svc, cat.image)} alt={tr(svc.alt || cat.alt, lang) || ''} imgClass="aspect-[4/3] w-full object-cover object-[50%_25%]">
+                    <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-plum to-transparent" aria-hidden="true" />
                     <p className="absolute bottom-4 left-6 text-xs font-bold uppercase tracking-[0.24em] text-gold-bright">{t.book.summary}</p>
-                  </div>
+                  </ZoomPhoto>
+                  {stylePhotos(svc, cat.image).length > 1 && <PhotoStrip photos={stylePhotos(svc, cat.image)} alt={tr(svc.alt || cat.alt, lang) || ''} className="px-6 pt-5 md:px-8" />}
                   <div className="p-6 md:p-8">
                     <h2 className="text-3xl md:text-4xl">{tr(svc.name, lang)}</h2>
                     <p className="mt-1 text-haze">{tr(cat.name, lang)}</p>

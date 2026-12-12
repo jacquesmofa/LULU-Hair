@@ -130,6 +130,10 @@ content:
               - name: "priceTo"
                 label: "Price to"
                 type: "number"
+              - name: "gallery"
+                label: "Gallery"
+                type: "image"
+                list: true
           - name: "quote"
             label: "Quote"
             type: "boolean"
