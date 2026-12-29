@@ -1,0 +1,58 @@
+{
+ "/media/photos/stock-6923437.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 302345,
+  "bytes": 208456
+ },
+ "/media/photos/stock-30091514.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 491615,
+  "bytes": 85734
+ },
+ "/media/photos/stock-33664383.webp": {
+  "ok": true,
+  "w": 1200,
+  "h": 1600,
+  "sw": 750,
+  "from": 421366,
+  "bytes": 126994
+ },
+ "/media/photos/stock-34191088.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 1288383,
+  "bytes": 579462
+ },
+ "/media/photos/stock-6923450.webp": {
+  "ok": true,
+  "w": 1600,
+  "h": 1067,
+  "sw": 800,
+  "from": 295637,
+  "bytes": 204998
+ },
+ "/media/photos/stock-36441633.webp": {
+  "ok": true,
+  "w": 1131,
+  "h": 1600,
+  "sw": 707,
+  "from": 757990,
+  "bytes": 286036
+ },
+ "/media/photos/stock-34384310.webp": {
+  "ok": true,
+  "w": 1067,
+  "h": 1600,
+  "sw": 667,
+  "from": 288271,
+  "bytes": 59642
+ }
+}
